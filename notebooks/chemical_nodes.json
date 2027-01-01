@@ -3,498 +3,630 @@
     "label": "Global chemicals market (broad)",
     "parent": "",
     "value": 5500,
-    "hover": "Broad definition incl. specialties and formulated products; CEFIC ex-pharma world chemical sales ~US$5.5T (2023), ~US$6T incl. pharma. Named segments below are itemized; the remainder is many smaller/formulated lines."
+    "hover": "World chemical sales excluding pharmaceuticals, ~US$5.5T in 2025. Derived from Cefic: EU27 sales of €621B were 12.7% of the world total. Named segments below are itemized; the remainder is many smaller or formulated lines."
   },
   {
     "label": "Petrochemicals & Polymers",
     "parent": "Global chemicals market (broad)",
-    "value": 875,
-    "hover": "Bulk olefins, aromatics, base polymers; net ~US$0.7T 2024. Shown at ~US$875B here as the gross sum of the overlapping product-market slices below (which double-count shared upstream feedstocks such as ethylene)."
+    "value": 905.37,
+    "hover": "Bulk olefins, aromatics, base polymers; net ~US$0.67T in 2025. Shown at ~US$905B here as the gross sum of the overlapping slices below, which double-count shared upstream feedstocks such as ethylene."
   },
   {
-    "label": "Light olefins — Ethylene",
+    "label": "Light olefins - Ethylene",
     "parent": "Petrochemicals & Polymers",
-    "value": 195,
-    "hover": "Ethylene core building block; analysts place 2024 market ~US$190–200B."
+    "value": 183.4,
+    "hover": "Ethylene core building block; ~US$183B in 2025 (VPA Research). Other 2025 estimates run to ~US$239B."
   },
   {
-    "label": "ExxonMobil — Ethylene",
-    "parent": "Light olefins — Ethylene",
+    "label": "ExxonMobil - Ethylene",
+    "parent": "Light olefins - Ethylene",
     "value": 60,
-    "hover": "Large global cracker base (US, Singapore, China Huizhou)."
+    "hover": "Large global cracker base (US, Singapore, China Huizhou). Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "Sinopec — Ethylene",
-    "parent": "Light olefins — Ethylene",
+    "label": "Sinopec - Ethylene",
+    "parent": "Light olefins - Ethylene",
     "value": 50,
-    "hover": "China Petrochemical Corp. with extensive China olefins capacity."
+    "hover": "China Petrochemical Corp. with extensive China olefins capacity. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "SABIC — Ethylene",
-    "parent": "Light olefins — Ethylene",
+    "label": "SABIC - Ethylene",
+    "parent": "Light olefins - Ethylene",
     "value": 40,
-    "hover": "World-scale Middle East ethylene and derivatives."
+    "hover": "World-scale Middle East ethylene and derivatives. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "Light olefins — Propylene",
+    "label": "Light olefins - Propylene",
     "parent": "Petrochemicals & Polymers",
-    "value": 120,
-    "hover": "Propylene feeding PP, acrylonitrile, propylene oxide, cumene; ~US$115–130B 2024."
+    "value": 130.97,
+    "hover": "Propylene feeding PP, acrylonitrile, propylene oxide, cumene; ~US$131B in 2025 (Fortune Business Insights)."
   },
   {
-    "label": "Sinopec — Propylene",
-    "parent": "Light olefins — Propylene",
+    "label": "Sinopec - Propylene",
+    "parent": "Light olefins - Propylene",
     "value": 32,
-    "hover": "Major propylene supplier with very large C3 capacity."
+    "hover": "Major propylene supplier with very large C3 capacity. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "LyondellBasell — Propylene",
-    "parent": "Light olefins — Propylene",
+    "label": "LyondellBasell - Propylene",
+    "parent": "Light olefins - Propylene",
     "value": 30,
-    "hover": "Large propylene and derivatives footprint; strong in polyolefins."
+    "hover": "Large propylene and derivatives footprint; strong in polyolefins. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "Dow — Propylene",
-    "parent": "Light olefins — Propylene",
+    "label": "Dow - Propylene",
+    "parent": "Light olefins - Propylene",
     "value": 26,
-    "hover": "Global propylene player highlighted in market reports."
+    "hover": "Global propylene player highlighted in market reports. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "Aromatics (BTX anchor — Benzene)",
+    "label": "Aromatics (BTX anchor - Benzene, 2024)",
     "parent": "Petrochemicals & Polymers",
     "value": 90,
-    "hover": "Benzene ~US$50B; broader BTX set roughly ~US$80–100B 2024."
+    "hover": "2024 figure, not updated: benzene ~US$50B, broader BTX set roughly US$80-100B. 2025 estimates use definitions too different to compare."
   },
   {
-    "label": "ExxonMobil — Aromatics",
-    "parent": "Aromatics (BTX anchor — Benzene)",
+    "label": "ExxonMobil - Aromatics",
+    "parent": "Aromatics (BTX anchor - Benzene, 2024)",
     "value": 18,
-    "hover": "Integrated refiner/petchem with major benzene/aromatics footprint."
+    "hover": "Integrated refiner/petchem with major benzene/aromatics footprint. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "BASF — Aromatics",
-    "parent": "Aromatics (BTX anchor — Benzene)",
+    "label": "BASF - Aromatics",
+    "parent": "Aromatics (BTX anchor - Benzene, 2024)",
     "value": 16,
-    "hover": "Large aromatics and downstream styrenics chain."
+    "hover": "Large aromatics and downstream styrenics chain. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "Sinopec — Aromatics",
-    "parent": "Aromatics (BTX anchor — Benzene)",
+    "label": "Sinopec - Aromatics",
+    "parent": "Aromatics (BTX anchor - Benzene, 2024)",
     "value": 14,
-    "hover": "Cited among leading benzene/aromatics suppliers."
+    "hover": "Cited among leading benzene/aromatics suppliers. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Polyethylene (PE)",
     "parent": "Petrochemicals & Polymers",
-    "value": 140,
-    "hover": "LDPE/LLDPE/HDPE; broad analyst range ~US$115–160B 2024 (mid ~US$140B)."
+    "value": 166.5,
+    "hover": "LDPE/LLDPE/HDPE; ~US$166.5B in 2025 (Grand View Research). Fortune Business Insights has ~US$120B."
   },
   {
-    "label": "LyondellBasell — PE",
+    "label": "LyondellBasell - PE",
     "parent": "Polyethylene (PE)",
     "value": 30,
-    "hover": "Large global PE portfolio across grades."
+    "hover": "Large global PE portfolio across grades. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "ExxonMobil — PE",
+    "label": "ExxonMobil - PE",
     "parent": "Polyethylene (PE)",
     "value": 28,
-    "hover": "Major HDPE/LDPE/LLDPE producer."
+    "hover": "Major HDPE/LDPE/LLDPE producer. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "PetroChina / CNPC — PE",
+    "label": "PetroChina / CNPC - PE",
     "parent": "Polyethylene (PE)",
     "value": 26,
-    "hover": "Highlighted as a leading PE player in Asia."
+    "hover": "Highlighted as a leading PE player in Asia. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Polypropylene (PP)",
     "parent": "Petrochemicals & Polymers",
-    "value": 130,
-    "hover": "Rigid packaging, fibers, films; ~US$125–135B 2024 (mid ~US$130B)."
+    "value": 135.2,
+    "hover": "Rigid packaging, fibers, films; ~US$135B in 2025 (Grand View Research)."
   },
   {
-    "label": "LyondellBasell — PP",
+    "label": "LyondellBasell - PP",
     "parent": "Polypropylene (PP)",
     "value": 28,
-    "hover": "Frequently cited as a leading PP producer."
+    "hover": "Frequently cited as a leading PP producer. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "PetroChina / CNPC — PP",
+    "label": "PetroChina / CNPC - PP",
     "parent": "Polypropylene (PP)",
     "value": 24,
-    "hover": "Listed among top PP producers."
+    "hover": "Listed among top PP producers. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "SABIC — PP",
+    "label": "SABIC - PP",
     "parent": "Polypropylene (PP)",
     "value": 22,
-    "hover": "Major PP player with global reach."
+    "hover": "Major PP player with global reach. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Polyvinyl chloride (PVC)",
     "parent": "Petrochemicals & Polymers",
-    "value": 87,
-    "hover": "Construction polymer; multiple sources converge near US$87B 2024."
+    "value": 78.26,
+    "hover": "Construction polymer; ~US$78B in 2025 (Fortune Business Insights); Global Market Insights has ~US$75B."
   },
   {
-    "label": "Shin-Etsu — PVC",
+    "label": "Shin-Etsu - PVC",
     "parent": "Polyvinyl chloride (PVC)",
     "value": 16,
-    "hover": "Frequently ranked #1 global PVC producer."
+    "hover": "Frequently ranked #1 global PVC producer. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "Formosa Plastics — PVC",
+    "label": "Formosa Plastics - PVC",
     "parent": "Polyvinyl chloride (PVC)",
     "value": 15,
-    "hover": "Very large PVC capacity across Asia and US."
+    "hover": "Very large PVC capacity across Asia and US. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "Westlake — PVC",
+    "label": "Westlake - PVC",
     "parent": "Polyvinyl chloride (PVC)",
     "value": 12,
-    "hover": "Major US-based PVC player."
+    "hover": "Major US-based PVC player. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "PET resins",
     "parent": "Petrochemicals & Polymers",
-    "value": 38,
-    "hover": "Bottle and fiber-grade PET resin; ~US$35–40B 2024 (PET share of ~US$48B PET+PBT)."
+    "value": 41.5,
+    "hover": "Bottle and fiber-grade PET resin; ~US$41.5B in 2025 (Grand View Research)."
   },
   {
-    "label": "Indorama Ventures — PET",
+    "label": "Indorama Ventures - PET",
     "parent": "PET resins",
     "value": 9,
-    "hover": "Often cited as a leading global PET producer."
+    "hover": "Often cited as a leading global PET producer. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "Alpek — PET",
+    "label": "Alpek - PET",
     "parent": "PET resins",
     "value": 6,
-    "hover": "Major PET/PET resin player."
+    "hover": "Major PET/PET resin player. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "Reliance Industries — PET",
+    "label": "Reliance Industries - PET",
     "parent": "PET resins",
     "value": 6,
-    "hover": "Large integrated PET/polyester capacity."
+    "hover": "Large integrated PET/polyester capacity. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Polystyrene & styrenics",
     "parent": "Petrochemicals & Polymers",
-    "value": 42,
-    "hover": "PS, EPS, and broader styrenic polymers; ~US$35–50B 2024."
+    "value": 51.1,
+    "hover": "Polystyrene; ~US$51B in 2025 (VPA Research)."
   },
   {
-    "label": "INEOS Styrolution — Styrenics",
+    "label": "INEOS Styrolution - Styrenics",
     "parent": "Polystyrene & styrenics",
     "value": 9,
-    "hover": "Focused styrenics specialist; leading PS/styrenics supplier."
+    "hover": "Focused styrenics specialist; leading PS/styrenics supplier. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "TotalEnergies — Styrenics",
+    "label": "TotalEnergies - Styrenics",
     "parent": "Polystyrene & styrenics",
     "value": 7,
-    "hover": "Major PS and styrenics player."
+    "hover": "Major PS and styrenics player. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
-    "label": "SABIC — Styrenics",
+    "label": "SABIC - Styrenics",
     "parent": "Polystyrene & styrenics",
     "value": 6,
-    "hover": "Global styrenics and PS presence."
+    "hover": "Global styrenics and PS presence. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Specialty Chemicals",
     "parent": "Global chemicals market (broad)",
-    "value": 950,
-    "hover": "High-value, lower-volume materials; ~US$0.9–1.0T 2024."
+    "value": 1000,
+    "hover": "High-value, lower-volume materials; ~US$1.0T in 2025 (Grand View Research)."
   },
   {
     "label": "Agrochemicals",
     "parent": "Global chemicals market (broad)",
-    "value": 250,
-    "hover": "Crop protection + fertilizers; ~US$0.25T 2024 (crop protection alone is ~$70–96B)."
+    "value": 299.7,
+    "hover": "Crop protection and fertilizers; ~US$300B in 2025 (Grand View Research). Wider scope than the ~US$250B shown in the 2024 edition."
   },
   {
     "label": "Industrial Gases",
     "parent": "Global chemicals market (broad)",
-    "value": 110,
-    "hover": "O2, N2, H2, CO₂, noble gases; on-site and merchant supply; ~US$0.11T 2024."
+    "value": 119.1,
+    "hover": "O2, N2, H2, CO₂, noble gases; on-site and merchant supply; ~US$119B in 2025 (Grand View Research)."
   },
   {
-    "label": "Consumer & Care Ingredients",
+    "label": "Consumer & Care Ingredients (2024)",
     "parent": "Global chemicals market (broad)",
     "value": 125,
-    "hover": "Detergent and personal-care surfactants/ingredients; fragmented space; ~US$0.10–0.15T 2024."
+    "hover": "2024 figure, not updated: detergent and personal-care surfactants/ingredients; fragmented space, ~US$100-150B."
   },
   {
     "label": "BASF – Petrochemicals",
     "parent": "Petrochemicals & Polymers",
-    "value": 8.75,
-    "hover": "BASF petrochemicals 2024 sales ≈ €8.1B → ~US$8.75B. Logo: media/companies/chemical_industry/basf.png"
+    "value": 8.47,
+    "hover": "BASF Petrochemicals division 2025 sales €7.49B → ~US$8.5B. Logo: media/companies/chemical_industry/basf.png"
   },
   {
     "label": "Dow – Packaging & Specialty Plastics",
     "parent": "Petrochemicals & Polymers",
-    "value": 21.8,
-    "hover": "Dow Packaging & Specialty Plastics 2024 net sales: US$21.8B. Logo: media/companies/chemical_industry/dow.png"
+    "value": 19.97,
+    "hover": "Dow Packaging & Specialty Plastics 2025 net sales: US$19.97B. Logo: media/companies/chemical_industry/dow.png"
   },
   {
     "label": "Bayer – Crop Science",
     "parent": "Agrochemicals",
-    "value": 24.1,
-    "hover": "Bayer Crop Science 2024 sales €22.3B → ~US$24.1B. Logo: media/companies/chemical_industry/bayer.png"
+    "value": 24.43,
+    "hover": "Bayer Crop Science 2025 sales €21.6B → ~US$24.4B. Logo: media/companies/chemical_industry/bayer.png"
   },
   {
     "label": "Corteva",
     "parent": "Agrochemicals",
-    "value": 16.9,
-    "hover": "Corteva 2024 net sales: US$16.9B. Logo: media/companies/chemical_industry/corteva.png"
+    "value": 17.4,
+    "hover": "Corteva 2025 net sales: US$17.4B. Logo: media/companies/chemical_industry/corteva.png"
   },
   {
     "label": "Linde",
     "parent": "Industrial Gases",
-    "value": 33.0,
-    "hover": "Linde 2024 sales: US$33.0B. Logo: media/companies/chemical_industry/linde.png"
+    "value": 33.99,
+    "hover": "Linde 2025 sales: US$34.0B. Logo: media/companies/chemical_industry/linde.png"
   },
   {
     "label": "Air Products",
     "parent": "Industrial Gases",
-    "value": 12.1,
-    "hover": "Air Products fiscal 2024 sales: US$12.1B. Logo: media/companies/chemical_industry/air_products.png"
+    "value": 12.0,
+    "hover": "Air Products fiscal 2025 sales: US$12.0B. Logo: media/companies/chemical_industry/air_products.png"
   },
   {
     "label": "BASF – Care Chemicals",
-    "parent": "Consumer & Care Ingredients",
-    "value": 5.1,
-    "hover": "BASF Care Chemicals division 2024 sales €4.75B → ~US$5.1B (the €10.8B 'Chemicals' segment is petrochemicals/intermediates, a different segment). Logo: media/companies/chemical_industry/basf.png"
+    "parent": "Consumer & Care Ingredients (2024)",
+    "value": 5.38,
+    "hover": "BASF Care Chemicals division 2025 sales €4.77B → ~US$5.4B. Logo: media/companies/chemical_industry/basf.png"
   },
   {
     "label": "Croda – Consumer Care",
-    "parent": "Consumer & Care Ingredients",
-    "value": 1.2,
-    "hover": "Croda consumer care ~57% of £1.63B → ~US$1.2B. Logo: media/companies/chemical_industry/croda.png"
+    "parent": "Consumer & Care Ingredients (2024)",
+    "value": 1.28,
+    "hover": "Croda Consumer Care 2025 sales £973M → ~US$1.3B (group £1.70B). Logo: media/companies/chemical_industry/croda.png"
   },
   {
     "label": "Evonik – Care Solutions",
-    "parent": "Consumer & Care Ingredients",
-    "value": 5.0,
-    "hover": "Evonik care-focused lines (subset of €15.2B); illustrative ~US$5.0B. Logo: media/companies/chemical_industry/evonik.png"
+    "parent": "Consumer & Care Ingredients (2024)",
+    "value": 2.04,
+    "hover": "Evonik Care Solutions 2025 sales €1.81B → ~US$2.0B. Replaces an illustrative US$5.0B in the 2024 edition. Logo: media/companies/chemical_industry/evonik.png"
   },
   {
     "label": "Paints, Coatings & Inks",
     "parent": "Specialty Chemicals",
-    "value": 211,
-    "hover": "Architectural, industrial, automotive, marine coatings; ~US$211B 2024."
+    "value": 219.9,
+    "hover": "Architectural, industrial, automotive, marine coatings; ~US$220B in 2025 (Grand View Research)."
   },
   {
     "label": "Sherwin-Williams",
     "parent": "Paints, Coatings & Inks",
-    "value": 23.1,
-    "hover": "Sherwin-Williams 2024 net sales ~US$23.1B."
+    "value": 23.57,
+    "hover": "Sherwin-Williams 2025 net sales ~US$23.6B."
   },
   {
     "label": "PPG Industries",
     "parent": "Paints, Coatings & Inks",
-    "value": 15.8,
-    "hover": "PPG Industries 2024 net sales ~US$15.8B."
+    "value": 15.9,
+    "hover": "PPG Industries 2025 net sales ~US$15.9B."
   },
   {
     "label": "AkzoNobel",
     "parent": "Paints, Coatings & Inks",
-    "value": 11.6,
-    "hover": "AkzoNobel 2024 revenue €10.7B → ~US$11.6B."
+    "value": 11.48,
+    "hover": "AkzoNobel 2025 revenue €10.2B → ~US$11.5B."
   },
   {
-    "label": "Construction Chemicals",
+    "label": "Construction Chemicals (2024)",
     "parent": "Specialty Chemicals",
-    "value": 65.6,
-    "hover": "Admixtures, waterproofing, sealants, mortars; ~US$65.6B 2024."
+    "value": 67.6,
+    "hover": "2024 figure, ~US$67.6B (Grand View Research); no 2025 value from the same publisher was found. Mordor Intelligence has ~US$86B for 2025."
   },
   {
     "label": "Sika",
-    "parent": "Construction Chemicals",
-    "value": 13.1,
-    "hover": "Sika 2024 sales CHF 11.8B → ~US$13.1B."
+    "parent": "Construction Chemicals (2024)",
+    "value": 13.48,
+    "hover": "Sika 2025 sales CHF 11.2B → ~US$13.5B (down in francs, up in dollars on currency)."
   },
   {
     "label": "Mapei",
-    "parent": "Construction Chemicals",
-    "value": 4.8,
-    "hover": "Mapei 2024 turnover ~€4.4B → ~US$4.8B."
+    "parent": "Construction Chemicals (2024)",
+    "value": 4.97,
+    "hover": "Mapei 2025 turnover just over €4.4B → ~US$5.0B."
   },
   {
     "label": "RPM International (Construction)",
-    "parent": "Construction Chemicals",
+    "parent": "Construction Chemicals (2024)",
     "value": 2.7,
-    "hover": "RPM Construction Products Group FY2024 sales ~US$2.7B."
+    "hover": "RPM Construction Products Group fiscal 2024 sales ~US$2.7B; no newer full-year segment figure was found."
   },
   {
     "label": "Adhesives & Sealants",
     "parent": "Specialty Chemicals",
-    "value": 72.8,
-    "hover": "Industrial adhesives, hot-melts, tapes; ~US$72.8B 2024."
+    "value": 77.1,
+    "hover": "Industrial adhesives, hot-melts, tapes; ~US$77B in 2025 (Grand View Research)."
   },
   {
     "label": "Henkel – Adhesive Tech",
     "parent": "Adhesives & Sealants",
-    "value": 11.9,
-    "hover": "Henkel Adhesive Technologies 2024 sales €10.97B → ~US$11.9B."
+    "value": 12.05,
+    "hover": "Henkel Adhesive Technologies 2025 sales €10.67B → ~US$12.1B."
   },
   {
     "label": "H.B. Fuller",
     "parent": "Adhesives & Sealants",
-    "value": 3.6,
-    "hover": "H.B. Fuller FY2024 net revenue ~US$3.6B."
+    "value": 3.47,
+    "hover": "H.B. Fuller fiscal 2025 net revenue ~US$3.47B."
   },
   {
     "label": "3M – Safety & Industrial",
     "parent": "Adhesives & Sealants",
-    "value": 11.0,
-    "hover": "3M Safety & Industrial (adhesives heavy) 2024 sales ~US$11.0B."
+    "value": 11.38,
+    "hover": "3M Safety & Industrial (adhesives heavy) 2025 sales ~US$11.4B."
   },
   {
     "label": "Electronic Chemicals",
     "parent": "Specialty Chemicals",
-    "value": 73.9,
-    "hover": "Semiconductor materials, photoresists, specialty gases; ~US$73.9B 2024."
+    "value": 75.9,
+    "hover": "Semiconductor materials, photoresists, specialty gases; ~US$75.9B in 2025 (BCC Research)."
   },
   {
     "label": "Shin-Etsu Chemical",
     "parent": "Electronic Chemicals",
-    "value": 5.5,
-    "hover": "Shin-Etsu semiconductor-silicon + electronics-materials ~US$5.5B (FY3/2025); total company ~¥2.5T is majority PVC/silicones, shown separately under PVC."
+    "value": 6.79,
+    "hover": "Shin-Etsu Electronics Materials segment, year to March 2026: ¥1,016B → ~US$6.8B. The 2024 edition showed a narrower US$5.5B slice."
   },
   {
     "label": "Entegris",
     "parent": "Electronic Chemicals",
-    "value": 3.24,
-    "hover": "Entegris 2024 net sales ~US$3.24B."
+    "value": 3.2,
+    "hover": "Entegris 2025 net sales ~US$3.2B."
   },
   {
     "label": "JSR Corporation",
     "parent": "Electronic Chemicals",
-    "value": 2.5,
-    "hover": "JSR Corporation photoresists/materials; est. ~US$2.5B."
+    "value": 1.31,
+    "hover": "JSR semiconductor materials sales ~¥196B in fiscal 2025 → ~US$1.3B, per press reports of Mitsui Chemicals' November 2026 agreement to buy JSR. The 2024 edition showed an estimate nearer JSR's group total."
   },
   {
     "label": "Water Treatment Chemicals",
     "parent": "Specialty Chemicals",
-    "value": 37.5,
-    "hover": "Coagulants, disinfectants, scale inhibitors; ~US$37.5B 2024."
+    "value": 35.8,
+    "hover": "Coagulants, disinfectants, scale inhibitors; ~US$35.8B in 2025 (Grand View Research). Lower than the 2024 edition because the publisher changed, not because the market shrank."
   },
   {
     "label": "Ecolab",
     "parent": "Water Treatment Chemicals",
     "value": 5.0,
-    "hover": "Ecolab Water segment ~US$5.0B (of ~$15.7B total company 2024 sales across Industrial, Institutional, Healthcare, Pest)."
+    "hover": "Illustrative water-treatment slice, kept from the 2024 edition. Ecolab total 2025 sales were ~US$16.1B; its Global Water segment sold US$2.0B in Q4 2025 alone."
   },
   {
     "label": "Kemira",
     "parent": "Water Treatment Chemicals",
-    "value": 3.2,
-    "hover": "Kemira 2024 revenue €2.95B → ~US$3.2B."
+    "value": 3.11,
+    "hover": "Kemira 2025 revenue €2.75B → ~US$3.1B."
   },
   {
     "label": "Kurita Water",
     "parent": "Water Treatment Chemicals",
-    "value": 2.8,
-    "hover": "Kurita Water Industries FY2024 revenue ¥409B → ~US$2.8B."
+    "value": 2.69,
+    "hover": "Kurita Water Industries revenue for the year to March 2026: ¥402.9B → ~US$2.7B."
   },
   {
     "label": "Oilfield Chemicals",
     "parent": "Specialty Chemicals",
-    "value": 29.0,
-    "hover": "Drilling fluids, production chemicals; ~US$29B 2024."
+    "value": 29.9,
+    "hover": "Drilling fluids, production chemicals; ~US$29.9B in 2025 (Grand View Research)."
   },
   {
-    "label": "ChampionX",
+    "label": "ChampionX (2024, now SLB)",
     "parent": "Oilfield Chemicals",
     "value": 3.6,
-    "hover": "ChampionX 2024 revenue ~US$3.6B; largely production chemicals."
+    "hover": "ChampionX 2024 revenue ~US$3.6B, its last full year as an independent company; acquired by SLB in July 2025."
   },
   {
     "label": "Halliburton (C&P)",
     "parent": "Oilfield Chemicals",
     "value": 5.5,
-    "hover": "Halliburton Completion & Production 2024 revenue ~US$13.3B; chemicals slice shown as ~US$5.5B."
+    "hover": "Halliburton Completion & Production 2025 revenue ~US$12.8B; chemicals slice of ~US$5.5B is illustrative."
   },
   {
     "label": "Baker Hughes (OFS)",
     "parent": "Oilfield Chemicals",
     "value": 5.5,
-    "hover": "Baker Hughes OFSE segment 2024 revenue ~US$15.63B; chemicals slice shown as ~US$5.5B."
+    "hover": "Baker Hughes OFSE segment 2024 revenue ~US$15.6B, down about 8% in 2025; chemicals slice of ~US$5.5B is illustrative."
   },
   {
     "label": "Personal-Care Ingredients",
     "parent": "Specialty Chemicals",
-    "value": 11.8,
-    "hover": "Surfactants, emollients, actives for cosmetics; ~US$11.8B 2024."
+    "value": 16.9,
+    "hover": "Specialty personal-care ingredients; ~US$16.9B in 2025 (Grand View Research). Wider scope than the US$11.8B shown in the 2024 edition."
   },
   {
     "label": "BASF – Personal Care",
     "parent": "Personal-Care Ingredients",
     "value": 4.0,
-    "hover": "BASF Personal Care (subset of Care Chemicals); est. ~US$4.0B."
+    "hover": "BASF Personal Care (subset of Care Chemicals); illustrative ~US$4.0B, not disclosed."
   },
   {
     "label": "Clariant – Care Chem",
     "parent": "Personal-Care Ingredients",
-    "value": 2.2,
-    "hover": "Clariant Care Chemicals sales ~CHF 2B → ~US$2.2B."
+    "value": 2.54,
+    "hover": "Clariant Care Chemicals 2025 sales CHF 2.11B → ~US$2.5B; includes lines outside personal care."
   },
   {
     "label": "Croda – Personal Care",
     "parent": "Personal-Care Ingredients",
     "value": 0.9,
-    "hover": "Croda Personal Care (subset of Consumer Care); est. ~US$0.9B."
+    "hover": "Croda Personal Care (subset of Consumer Care); illustrative ~US$0.9B."
   },
   {
     "label": "Flavors & Fragrances",
     "parent": "Specialty Chemicals",
-    "value": 32.3,
-    "hover": "Aroma chemicals, extracts for food/scent; ~US$32.3B 2024."
+    "value": 33.6,
+    "hover": "Aroma chemicals, extracts for food/scent; ~US$33.6B in 2025 (Grand View Research)."
   },
   {
     "label": "Givaudan",
     "parent": "Flavors & Fragrances",
-    "value": 8.4,
-    "hover": "Givaudan 2024 sales CHF 7.4B → ~US$8.4B."
+    "value": 8.99,
+    "hover": "Givaudan 2025 sales CHF 7.47B → ~US$9.0B."
   },
   {
     "label": "IFF",
     "parent": "Flavors & Fragrances",
-    "value": 11.48,
-    "hover": "IFF 2024 net sales ~US$11.48B."
+    "value": 10.89,
+    "hover": "IFF 2025 net sales ~US$10.9B."
   },
   {
     "label": "Symrise",
     "parent": "Flavors & Fragrances",
-    "value": 5.3,
-    "hover": "Symrise 2024 sales €4.9B → ~US$5.3B."
+    "value": 5.57,
+    "hover": "Symrise 2025 sales €4.93B → ~US$5.6B."
   },
   {
     "label": "Textile Chemicals",
     "parent": "Specialty Chemicals",
-    "value": 30.0,
-    "hover": "Dyes, finishing agents, auxiliaries; ~US$30B 2024."
+    "value": 28.6,
+    "hover": "Dyes, finishing agents, auxiliaries; ~US$28.6B in 2025 (Grand View Research; US$27.3B in 2024 on the same basis)."
   },
   {
-    "label": "Archroma",
+    "label": "Archroma (2023)",
     "parent": "Textile Chemicals",
     "value": 1.7,
-    "hover": "Archroma 2024 est. revenue ~US$1.7B."
+    "hover": "Archroma revenue ~US$1.7B (2023, third-party estimate); privately held, no newer figure found."
   },
   {
-    "label": "BASF – Textile",
+    "label": "BASF – Textile (Historical)",
     "parent": "Textile Chemicals",
     "value": 0.5,
-    "hover": "BASF Textile Chemicals (niche slice)."
+    "hover": "Historical scale only: BASF sold its textile chemicals business to Archroma."
   },
   {
     "label": "Huntsman (Historical)",
     "parent": "Textile Chemicals",
     "value": 0.9,
-    "hover": "Huntsman Textile Effects (sold 2023); historical scale ~US$0.9B."
+    "hover": "Huntsman Textile Effects, sold to Archroma in February 2023; historical scale ~US$0.9B."
+  },
+  {
+    "label": "Other and unitemized chemicals",
+    "parent": "Global chemicals market (broad)",
+    "value": 3050.83,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other ethylene",
+    "parent": "Light olefins - Ethylene",
+    "value": 33.4,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other propylene",
+    "parent": "Light olefins - Propylene",
+    "value": 42.97,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other aromatics",
+    "parent": "Aromatics (BTX anchor - Benzene, 2024)",
+    "value": 42,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other polyethylene",
+    "parent": "Polyethylene (PE)",
+    "value": 82.5,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other polypropylene",
+    "parent": "Polypropylene (PP)",
+    "value": 61.2,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other polyvinyl chloride",
+    "parent": "Polyvinyl chloride (PVC)",
+    "value": 35.26,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other PET resins",
+    "parent": "PET resins",
+    "value": 20.5,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other polystyrene & styrenics",
+    "parent": "Polystyrene & styrenics",
+    "value": 29.1,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other specialty chemicals",
+    "parent": "Specialty Chemicals",
+    "value": 414.7,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other agrochemicals",
+    "parent": "Agrochemicals",
+    "value": 257.87,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other industrial gases",
+    "parent": "Industrial Gases",
+    "value": 73.11,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other consumer & care ingredients",
+    "parent": "Consumer & Care Ingredients (2024)",
+    "value": 116.3,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other paints, coatings & inks",
+    "parent": "Paints, Coatings & Inks",
+    "value": 168.95,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other construction chemicals",
+    "parent": "Construction Chemicals (2024)",
+    "value": 46.45,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other adhesives & sealants",
+    "parent": "Adhesives & Sealants",
+    "value": 50.2,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other electronic chemicals",
+    "parent": "Electronic Chemicals",
+    "value": 64.6,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other water treatment chemicals",
+    "parent": "Water Treatment Chemicals",
+    "value": 25.0,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other oilfield chemicals",
+    "parent": "Oilfield Chemicals",
+    "value": 15.3,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other personal-care ingredients",
+    "parent": "Personal-Care Ingredients",
+    "value": 9.46,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other flavors & fragrances",
+    "parent": "Flavors & Fragrances",
+    "value": 8.15,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
+  },
+  {
+    "label": "Other textile chemicals",
+    "parent": "Textile Chemicals",
+    "value": 25.5,
+    "hover": "Everything in the parent figure that is not itemized here; added so child values sum exactly."
   }
 ]
