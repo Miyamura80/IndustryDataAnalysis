@@ -21,19 +21,19 @@
     "label": "ExxonMobil - Ethylene",
     "parent": "Light olefins - Ethylene",
     "value": 60,
-    "hover": "Large global cracker base (US, Singapore, China Huizhou). Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Large global cracker base (US, Singapore, China Huizhou). Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Sinopec - Ethylene",
     "parent": "Light olefins - Ethylene",
     "value": 50,
-    "hover": "China Petrochemical Corp. with extensive China olefins capacity. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "China Petrochemical Corp. with extensive China olefins capacity. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "SABIC - Ethylene",
     "parent": "Light olefins - Ethylene",
     "value": 40,
-    "hover": "World-scale Middle East ethylene and derivatives. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "World-scale Middle East ethylene and derivatives. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Light olefins - Propylene",
@@ -45,19 +45,19 @@
     "label": "Sinopec - Propylene",
     "parent": "Light olefins - Propylene",
     "value": 32,
-    "hover": "Major propylene supplier with very large C3 capacity. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Major propylene supplier with very large C3 capacity. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "LyondellBasell - Propylene",
     "parent": "Light olefins - Propylene",
     "value": 30,
-    "hover": "Large propylene and derivatives footprint; strong in polyolefins. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Large propylene and derivatives footprint; strong in polyolefins. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Dow - Propylene",
     "parent": "Light olefins - Propylene",
     "value": 26,
-    "hover": "Global propylene player highlighted in market reports. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Global propylene player highlighted in market reports. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Aromatics (BTX anchor - Benzene, 2024)",
@@ -69,19 +69,19 @@
     "label": "ExxonMobil - Aromatics",
     "parent": "Aromatics (BTX anchor - Benzene, 2024)",
     "value": 18,
-    "hover": "Integrated refiner/petchem with major benzene/aromatics footprint. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Integrated refiner/petchem with major benzene/aromatics footprint. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "BASF - Aromatics",
     "parent": "Aromatics (BTX anchor - Benzene, 2024)",
     "value": 16,
-    "hover": "Large aromatics and downstream styrenics chain. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Large aromatics and downstream styrenics chain. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Sinopec - Aromatics",
     "parent": "Aromatics (BTX anchor - Benzene, 2024)",
     "value": 14,
-    "hover": "Cited among leading benzene/aromatics suppliers. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Cited among leading benzene/aromatics suppliers. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Polyethylene (PE)",
@@ -93,19 +93,19 @@
     "label": "LyondellBasell - PE",
     "parent": "Polyethylene (PE)",
     "value": 30,
-    "hover": "Large global PE portfolio across grades. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Large global PE portfolio across grades. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "ExxonMobil - PE",
     "parent": "Polyethylene (PE)",
     "value": 28,
-    "hover": "Major HDPE/LDPE/LLDPE producer. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Major HDPE/LDPE/LLDPE producer. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "PetroChina / CNPC - PE",
     "parent": "Polyethylene (PE)",
     "value": 26,
-    "hover": "Highlighted as a leading PE player in Asia. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Highlighted as a leading PE player in Asia. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Polypropylene (PP)",
@@ -117,19 +117,19 @@
     "label": "LyondellBasell - PP",
     "parent": "Polypropylene (PP)",
     "value": 28,
-    "hover": "Frequently cited as a leading PP producer. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Frequently cited as a leading PP producer. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "PetroChina / CNPC - PP",
     "parent": "Polypropylene (PP)",
     "value": 24,
-    "hover": "Listed among top PP producers. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Listed among top PP producers. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "SABIC - PP",
     "parent": "Polypropylene (PP)",
     "value": 22,
-    "hover": "Major PP player with global reach. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Major PP player with global reach. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Polyvinyl chloride (PVC)",
@@ -141,19 +141,19 @@
     "label": "Shin-Etsu - PVC",
     "parent": "Polyvinyl chloride (PVC)",
     "value": 16,
-    "hover": "Frequently ranked #1 global PVC producer. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Frequently ranked #1 global PVC producer. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Formosa Plastics - PVC",
     "parent": "Polyvinyl chloride (PVC)",
     "value": 15,
-    "hover": "Very large PVC capacity across Asia and US. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Very large PVC capacity across Asia and US. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Westlake - PVC",
     "parent": "Polyvinyl chloride (PVC)",
     "value": 12,
-    "hover": "Major US-based PVC player. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Major US-based PVC player. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "PET resins",
@@ -165,19 +165,19 @@
     "label": "Indorama Ventures - PET",
     "parent": "PET resins",
     "value": 9,
-    "hover": "Often cited as a leading global PET producer. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Often cited as a leading global PET producer. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Alpek - PET",
     "parent": "PET resins",
     "value": 6,
-    "hover": "Major PET/PET resin player. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Major PET/PET resin player. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Reliance Industries - PET",
     "parent": "PET resins",
     "value": 6,
-    "hover": "Large integrated PET/polyester capacity. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Large integrated PET/polyester capacity. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Polystyrene & styrenics",
@@ -189,19 +189,19 @@
     "label": "INEOS Styrolution - Styrenics",
     "parent": "Polystyrene & styrenics",
     "value": 9,
-    "hover": "Focused styrenics specialist; leading PS/styrenics supplier. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Focused styrenics specialist; leading PS/styrenics supplier. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "TotalEnergies - Styrenics",
     "parent": "Polystyrene & styrenics",
     "value": 7,
-    "hover": "Major PS and styrenics player. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Major PS and styrenics player. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "SABIC - Styrenics",
     "parent": "Polystyrene & styrenics",
     "value": 6,
-    "hover": "Global styrenics and PS presence. Size is illustrative (earlier edition), not a disclosed or updated figure."
+    "hover": "Global styrenics and PS presence. Size is illustrative (carried over from the 2024 edition), not a disclosed or updated figure."
   },
   {
     "label": "Specialty Chemicals",

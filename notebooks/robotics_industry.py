@@ -155,7 +155,7 @@ def _(mo):
     mo.md(
         r"""
     How to read the icicle:
-    - Every "Other" box is calculated: the segment minus the companies shown.
+    - Every "Other" box is calculated and approximate: the segment minus the companies shown. AeroVironment (fiscal year to April 2026) includes some space and cyber work.
     - FANUC now shows only its Robot division (¥378.6B). The 2024 version used the whole company, which also makes CNC systems and machine tools. Ecovacs likewise shows only its robots.
     - Northrop Grumman Aeronautics (\$13.0B in 2025) and Elbit Systems (\$7.9B) are no longer boxes: most of that revenue is crewed aircraft and other defense systems, and neither publishes an uncrewed figure. Kratos, which does, was added.
     - The old "service robots" box was removed because it double counted the logistics, medical and consumer segments and made the children exceed the total.

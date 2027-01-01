@@ -184,7 +184,7 @@ def _(mo):
     How to read the icicle:
     - Every "Other" box is calculated: the segment minus the companies shown.
     - Company boxes use reported revenue where it exists. Fiscal years differ: Palo Alto Networks and Zscaler end in July 2025; CrowdStrike, SentinelOne, Okta and SailPoint end in January 2026.
-    - Each company is counted once. Palo Alto Networks sits under network, and Splunk is inside Cisco, although both sell across several segments.
+    - Companies with reported revenue are counted once. Microsoft and a few other illustrative ones appear in several segments. Palo Alto Networks sits under network, and Splunk is inside Cisco, although both sell across several segments.
     - Boxes marked 2024 illustrative are old rough allocations for companies that do not disclose the figure (Microsoft, IBM, Broadcom, telcos, Big 4). Microsoft last gave a security total in 2023 (over \$20B). Treat these as guesses.
     - ServiceNow now shows only its security and risk products (over \$1B in annual contract value), and Akamai only its security revenue. The 2024 version used much larger figures for both.
     - OT and SASE sit inside network/perimeter; SIEM, SOAR and XDR sit inside security operations; managed services includes MSSP and MDR.

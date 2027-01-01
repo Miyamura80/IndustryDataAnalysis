@@ -1,36 +1,206 @@
 [
-    {"label": "Space economy (2025)", "parent": "", "value": 686.0, "hover": "Space Foundation: $686B in 2025, up 12%"},
-    {"label": "Core satellite industry", "parent": "Space economy (2025)", "value": 303.0, "hover": "SIA / BryceTech 2025: launch + manufacturing + services + ground"},
-    {"label": "Ground equipment (sat)", "parent": "Core satellite industry", "value": 165.2, "hover": "SIA 2025: $165.2B, up 6%. GNSS devices are most of it; the 2025 dollar split is not public"},
-    {"label": "Garmin", "parent": "Ground equipment (sat)", "value": 7.25, "hover": "2025 revenue $7.25B; GNSS-centric devices (whole company)"},
-    {"label": "Kratos space (older est.)", "parent": "Ground equipment (sat)", "value": 0.7, "hover": "Older estimate; Kratos does not publish this. Company total for 2025: $1.35B"},
-    {"label": "u-blox (2023)", "parent": "Ground equipment (sat)", "value": 0.6, "hover": "2023 revenue. No 2025 figure: taken private by Advent"},
-    {"label": "Gilat", "parent": "Ground equipment (sat)", "value": 0.452, "hover": "2025 revenue $451.7M, up 48%"},
-    {"label": "Comtech (satellite segment)", "parent": "Ground equipment (sat)", "value": 0.269, "hover": "Fiscal 2025 (Jul) segment sales $269.3M, down 16.9%"},
-    {"label": "Intellian", "parent": "Ground equipment (sat)", "value": 0.225, "hover": "2025 revenue KRW 319.6B, about $0.22B"},
-    {"label": "Other ground equipment", "parent": "Ground equipment (sat)", "value": 155.704, "hover": "Calculated: parent minus the companies shown. Mostly GNSS chips and devices in phones, cars and wearables"},
-    {"label": "Satellite services", "parent": "Core satellite industry", "value": 105.0, "hover": "SIA 2025: $105.0B, down from $108.3B"},
-    {"label": "Starlink (SpaceX Connectivity)", "parent": "Satellite services", "value": 11.39, "hover": "2025 segment revenue $11.39B, from the SpaceX IPO filing as reported by the press"},
-    {"label": "Viasat (incl. Inmarsat)", "parent": "Satellite services", "value": 4.6, "hover": "Fiscal 2026 (Mar 2026) revenue $4.6B"},
-    {"label": "SES + Intelsat", "parent": "Satellite services", "value": 3.97, "hover": "2025 like-for-like revenue €3.51B, about $4.0B. Reported: €2.63B, with Intelsat from 17 July 2025"},
-    {"label": "Other satellite services", "parent": "Satellite services", "value": 85.04, "hover": "Calculated: parent minus the companies shown. Includes satellite TV, still a large part"},
-    {"label": "Satellite manufacturing", "parent": "Core satellite industry", "value": 20.4, "hover": "SIA 2025: $20.4B, roughly flat"},
-    {"label": "Airbus/Thales/Leonardo (planned, 2024 base)", "parent": "Satellite manufacturing", "value": 7.0, "hover": "About €6.5B yearly revenue on 2024 figures. Planned venture, expected in 2027; includes some services"},
-    {"label": "Intuitive Machines + Lanteris (pro forma)", "parent": "Satellite manufacturing", "value": 0.85, "hover": "Combined estimate from when the deal was announced. Lanteris, formerly Maxar Space Systems, joined in January 2026; Intuitive Machines alone had $0.21B in 2025"},
-    {"label": "Other manufacturing", "parent": "Satellite manufacturing", "value": 12.55, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Launch services", "parent": "Core satellite industry", "value": 12.4, "hover": "SIA 2025: $12.4B commercial launch revenue, up 33%"},
-    {"label": "SpaceX (Space segment)", "parent": "Launch services", "value": 4.09, "hover": "2025 segment revenue $4.09B, from the SpaceX IPO filing as reported by the press"},
-    {"label": "ULA (older est.)", "parent": "Launch services", "value": 1.0, "hover": "Older simplified estimate; ULA does not publish revenue"},
-    {"label": "Rocket Lab (launch)", "parent": "Launch services", "value": 0.199, "hover": "2025 launch services revenue $199M, of $602M total"},
-    {"label": "Other launch", "parent": "Launch services", "value": 7.111, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Government space budgets", "parent": "Space economy (2025)", "value": 141.7, "hover": "Space Foundation 2025: total minus commercial ($544.3B). Some of this money is also spent on the satellite industry"},
-    {"label": "Other commercial space", "parent": "Space economy (2025)", "value": 241.3, "hover": "Calculated: Space Foundation commercial ($544.3B) minus the SIA satellite industry ($303.0B)"},
-    {"label": "Earth observation & analytics (2024)", "parent": "Other commercial space", "value": 5.4, "hover": "Novaspace: $5.4B in 2024 (data $2.2B + services $3.2B); no 2025 figure found"},
-    {"label": "Planet", "parent": "Earth observation & analytics (2024)", "value": 0.308, "hover": "Fiscal 2026 (Jan 2026) revenue $307.7M, up 26%"},
-    {"label": "Spire", "parent": "Earth observation & analytics (2024)", "value": 0.072, "hover": "2025 revenue $71.6M; sold its maritime business in April 2025"},
-    {"label": "Other Earth observation", "parent": "Earth observation & analytics (2024)", "value": 5.02, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Space tourism & crew", "parent": "Other commercial space", "value": 1.4, "hover": "Middle of the 2025 range: GMI $1.2B to Fortune Business Insights $1.6B"},
-    {"label": "Virgin Galactic", "parent": "Space tourism & crew", "value": 0.002, "hover": "2025 revenue $1.5M; flights paused while new ships are built"},
-    {"label": "Other tourism & crew", "parent": "Space tourism & crew", "value": 1.398, "hover": "Calculated: parent minus the companies shown. Includes Blue Origin, which paused New Shepard in January 2026, and Axiom Space"},
-    {"label": "GNSS-enabled services and other", "parent": "Other commercial space", "value": 234.5, "hover": "Calculated remainder across two publishers. Mostly positioning and navigation services. EUSPA puts GNSS devices plus services at about €300B in 2024"}
+  {
+    "label": "Space economy (2025)",
+    "parent": "",
+    "value": 686.0,
+    "hover": "Space Foundation: $686B in 2025, up 12%"
+  },
+  {
+    "label": "Core satellite industry",
+    "parent": "Space economy (2025)",
+    "value": 303.0,
+    "hover": "SIA / BryceTech 2025: launch + manufacturing + services + ground"
+  },
+  {
+    "label": "Ground equipment (sat)",
+    "parent": "Core satellite industry",
+    "value": 165.2,
+    "hover": "SIA 2025: $165.2B, up 6%. GNSS devices are most of it; the 2025 dollar split is not public"
+  },
+  {
+    "label": "Garmin",
+    "parent": "Ground equipment (sat)",
+    "value": 7.25,
+    "hover": "2025 revenue $7.25B; GNSS-centric devices (whole company)"
+  },
+  {
+    "label": "Kratos space (older est.)",
+    "parent": "Ground equipment (sat)",
+    "value": 0.7,
+    "hover": "Older estimate; Kratos does not publish this. Company total for 2025: $1.35B"
+  },
+  {
+    "label": "u-blox (2023)",
+    "parent": "Ground equipment (sat)",
+    "value": 0.6,
+    "hover": "2023 revenue. No 2025 figure: taken private by Advent"
+  },
+  {
+    "label": "Gilat",
+    "parent": "Ground equipment (sat)",
+    "value": 0.452,
+    "hover": "2025 revenue $451.7M, up 48%"
+  },
+  {
+    "label": "Comtech (satellite segment)",
+    "parent": "Ground equipment (sat)",
+    "value": 0.269,
+    "hover": "Fiscal 2025 (Jul) segment sales $269.3M, down 16.9%"
+  },
+  {
+    "label": "Intellian",
+    "parent": "Ground equipment (sat)",
+    "value": 0.225,
+    "hover": "2025 revenue KRW 319.6B, about $0.22B"
+  },
+  {
+    "label": "Other ground equipment",
+    "parent": "Ground equipment (sat)",
+    "value": 155.704,
+    "hover": "Calculated: parent minus the companies shown. Mostly GNSS chips and devices in phones, cars and wearables"
+  },
+  {
+    "label": "Satellite services",
+    "parent": "Core satellite industry",
+    "value": 105.0,
+    "hover": "SIA 2025: $105.0B, down from $108.3B"
+  },
+  {
+    "label": "Starlink (SpaceX Connectivity)",
+    "parent": "Satellite services",
+    "value": 11.39,
+    "hover": "2025 segment revenue $11.39B, from the SpaceX IPO filing as reported by the press"
+  },
+  {
+    "label": "Viasat (incl. Inmarsat)",
+    "parent": "Satellite services",
+    "value": 4.6,
+    "hover": "Fiscal 2026 (Mar 2026) revenue $4.6B"
+  },
+  {
+    "label": "SES + Intelsat",
+    "parent": "Satellite services",
+    "value": 3.97,
+    "hover": "2025 like-for-like revenue €3.51B, about $4.0B. Reported: €2.63B, with Intelsat from 17 July 2025"
+  },
+  {
+    "label": "Other satellite services",
+    "parent": "Satellite services",
+    "value": 85.04,
+    "hover": "Calculated: parent minus the companies shown. Includes satellite TV, still a large part"
+  },
+  {
+    "label": "Satellite manufacturing",
+    "parent": "Core satellite industry",
+    "value": 20.4,
+    "hover": "SIA 2025: $20.4B, roughly flat"
+  },
+  {
+    "label": "Airbus/Thales/Leonardo (planned, 2024 base)",
+    "parent": "Satellite manufacturing",
+    "value": 7.0,
+    "hover": "About €6.5B yearly revenue on 2024 figures. Planned venture, expected in 2027; includes some services"
+  },
+  {
+    "label": "Intuitive Machines + Lanteris (pro forma)",
+    "parent": "Satellite manufacturing",
+    "value": 0.85,
+    "hover": "Combined estimate from when the deal was announced. Lanteris, formerly Maxar Space Systems, joined in January 2026; Intuitive Machines alone had $0.21B in 2025"
+  },
+  {
+    "label": "Other manufacturing",
+    "parent": "Satellite manufacturing",
+    "value": 12.55,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Launch services",
+    "parent": "Core satellite industry",
+    "value": 12.4,
+    "hover": "SIA 2025: $12.4B commercial launch revenue, up 33%"
+  },
+  {
+    "label": "SpaceX (Space segment)",
+    "parent": "Launch services",
+    "value": 4.09,
+    "hover": "2025 segment revenue $4.09B, from the SpaceX IPO filing as reported by the press"
+  },
+  {
+    "label": "ULA (older est.)",
+    "parent": "Launch services",
+    "value": 1.0,
+    "hover": "Older simplified estimate; ULA does not publish revenue"
+  },
+  {
+    "label": "Rocket Lab (launch)",
+    "parent": "Launch services",
+    "value": 0.199,
+    "hover": "2025 launch services revenue $199M, of $602M total"
+  },
+  {
+    "label": "Other launch",
+    "parent": "Launch services",
+    "value": 7.111,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Government space budgets",
+    "parent": "Space economy (2025)",
+    "value": 141.7,
+    "hover": "Space Foundation 2025: total minus commercial ($544.3B). Some of this money is also spent on the satellite industry"
+  },
+  {
+    "label": "Other commercial space",
+    "parent": "Space economy (2025)",
+    "value": 241.3,
+    "hover": "Calculated: Space Foundation commercial ($544.3B) minus the SIA satellite industry ($303.0B)"
+  },
+  {
+    "label": "Earth observation & analytics (2024)",
+    "parent": "Other commercial space",
+    "value": 5.4,
+    "hover": "Novaspace: $5.4B in 2024 (data $2.2B + services $3.2B); no 2025 figure found"
+  },
+  {
+    "label": "Planet",
+    "parent": "Earth observation & analytics (2024)",
+    "value": 0.308,
+    "hover": "Fiscal 2026 (Jan 2026) revenue $307.7M, up 26%"
+  },
+  {
+    "label": "Spire",
+    "parent": "Earth observation & analytics (2024)",
+    "value": 0.072,
+    "hover": "2025 revenue $71.6M; sold its maritime business in April 2025"
+  },
+  {
+    "label": "Other Earth observation",
+    "parent": "Earth observation & analytics (2024)",
+    "value": 5.02,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Space tourism & crew",
+    "parent": "Other commercial space",
+    "value": 1.4,
+    "hover": "Middle of the 2025 range: GMI $1.2B to Fortune Business Insights $1.6B"
+  },
+  {
+    "label": "Virgin Galactic",
+    "parent": "Space tourism & crew",
+    "value": 0.002,
+    "hover": "2025 revenue $1.5M; flights paused while new ships are built"
+  },
+  {
+    "label": "Other tourism & crew",
+    "parent": "Space tourism & crew",
+    "value": 1.398,
+    "hover": "Calculated: parent minus the companies shown. Includes Blue Origin, which paused New Shepard in January 2026, and Axiom Space"
+  },
+  {
+    "label": "GNSS-enabled services and other",
+    "parent": "Other commercial space",
+    "value": 234.5,
+    "hover": "Calculated remainder across two publishers. Mostly positioning and navigation services. EUSPA puts GNSS devices plus services at about €300B in 2024"
+  }
 ]

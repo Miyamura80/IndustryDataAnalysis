@@ -150,7 +150,7 @@ def _(mo):
     How to read the icicle:
     - The root is the Space Foundation total. The core satellite industry is SIA's figure. The two publishers use different definitions: SIA's own total for the space economy is \$429B.
     - Two boxes are calculated across publishers. "Government space budgets" is the total minus commercial. "Other commercial space" is commercial minus the SIA satellite industry, and it is mostly positioning and navigation services. Agencies also buy from the satellite industry, so some overlap remains.
-    - Every "Other" box is its parent minus the companies shown.
+    - Every "Other" box is its parent minus the companies shown, so it is rough: fiscal years differ (Viasat ends March 2026, Planet January 2026) and Garmin is whole-company revenue.
     - The 2024 version showed GNSS downstream (\$260B) as its own box. That figure includes GNSS devices, which SIA already counts as ground equipment, so it is now only mentioned: EUSPA puts GNSS devices and services at about €300B in 2024.
     - Ground equipment is no longer split into GNSS, network and consumer gear, because the 2025 dollar split is not public. SIA gives growth only: GNSS 6%, network 8%.
     - Removed: Qualcomm (its whole \$39B is not GNSS), Maxar (its satellite unit is now Lanteris), Blue Origin and Axiom (no usable revenue figure).

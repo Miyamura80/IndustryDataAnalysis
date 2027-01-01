@@ -1,45 +1,260 @@
 [
-    {"label": "Cybersecurity (2025 est.)", "parent": "", "value": 225.9, "hover": "Sum of nine segment estimates; inside the $213B to $272B range of published 2025 totals"},
-    {"label": "Network & perimeter + OT", "parent": "Cybersecurity (2025 est.)", "value": 49.5, "hover": "Dell'Oro network security ~$26B + MarketsandMarkets OT security $23.5B, both 2025"},
-    {"label": "Palo Alto Networks", "parent": "Network & perimeter + OT", "value": 9.2, "hover": "Fiscal 2025 (Jul) revenue $9.2B. Whole company, counted once here although it also sells cloud, SOC and identity"},
-    {"label": "Cisco incl. Splunk (approx.)", "parent": "Network & perimeter + OT", "value": 8.0, "hover": "Approximate fiscal 2025 run rate; the last quarter was $1.95B. Full-year figure not confirmed"},
-    {"label": "Fortinet", "parent": "Network & perimeter + OT", "value": 6.8, "hover": "2025 revenue $6.80B"},
-    {"label": "Check Point", "parent": "Network & perimeter + OT", "value": 2.73, "hover": "2025 revenue $2.73B"},
-    {"label": "Other network + OT", "parent": "Network & perimeter + OT", "value": 22.77, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Managed security services (MSS/MDR)", "parent": "Cybersecurity (2025 est.)", "value": 39.5, "hover": "MarketsandMarkets 2025: $39.5B (Fortune $39.9B, Grand View $38.0B)"},
-    {"label": "Accenture Security (2024)", "parent": "Managed security services (MSS/MDR)", "value": 10.0, "hover": "Last figure used: about $10B in 2024. No fiscal 2025 figure found"},
-    {"label": "IBM Security (2024 illustrative)", "parent": "Managed security services (MSS/MDR)", "value": 5.0, "hover": "2024-era illustrative allocation; not disclosed and not updated."},
-    {"label": "Telco MSSPs (2024 illustrative)", "parent": "Managed security services (MSS/MDR)", "value": 5.0, "hover": "AT&T, BT, Orange and peers. 2024-era illustrative allocation; not disclosed and not updated."},
-    {"label": "Other managed services", "parent": "Managed security services (MSS/MDR)", "value": 19.5, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Cloud security", "parent": "Cybersecurity (2025 est.)", "value": 39.1, "hover": "Grand View 2025: $39.1B (range $31B to $50B)"},
-    {"label": "Zscaler", "parent": "Cloud security", "value": 2.67, "hover": "Fiscal 2025 (Jul) revenue $2.67B"},
-    {"label": "Wiz (ARR, press report)", "parent": "Cloud security", "value": 1.0, "hover": "Reported to have passed $1B ARR in 2025. Google closed its $32B purchase in March 2026"},
-    {"label": "Other cloud security", "parent": "Cloud security", "value": 35.43, "hover": "Calculated: parent minus the companies shown. Includes cloud products of Microsoft, Palo Alto Networks and CrowdStrike"},
-    {"label": "Identity security (IAM/PAM/IGA)", "parent": "Cybersecurity (2025 est.)", "value": 26.0, "hover": "MarketsandMarkets 2025: $26.0B"},
-    {"label": "Microsoft identity (2024 illustrative)", "parent": "Identity security (IAM/PAM/IGA)", "value": 5.0, "hover": "2024-era illustrative allocation; not disclosed and not updated."},
-    {"label": "Okta", "parent": "Identity security (IAM/PAM/IGA)", "value": 2.92, "hover": "Fiscal 2026 (Jan 2026) revenue $2.92B"},
-    {"label": "CyberArk", "parent": "Identity security (IAM/PAM/IGA)", "value": 1.36, "hover": "2025 revenue $1.36B. Bought by Palo Alto Networks in February 2026"},
-    {"label": "SailPoint", "parent": "Identity security (IAM/PAM/IGA)", "value": 1.07, "hover": "Fiscal 2026 (Jan 2026) revenue $1.07B"},
-    {"label": "Other identity", "parent": "Identity security (IAM/PAM/IGA)", "value": 15.65, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "GRC / security-driven compliance", "parent": "Cybersecurity (2025 est.)", "value": 20.5, "hover": "MarketsandMarkets eGRC 2025: $20.5B ($18.3B in 2024)"},
-    {"label": "Big 4 + boutiques (2024 illustrative)", "parent": "GRC / security-driven compliance", "value": 6.0, "hover": "2024-era illustrative allocation; not disclosed and not updated."},
-    {"label": "ServiceNow (security & risk)", "parent": "GRC / security-driven compliance", "value": 1.0, "hover": "Security and risk passed $1B annual contract value (Q3 2025 call)"},
-    {"label": "RSA / Archer and peers (2024 illustrative)", "parent": "GRC / security-driven compliance", "value": 1.0, "hover": "2024-era illustrative allocation; not disclosed and not updated."},
-    {"label": "Other GRC", "parent": "GRC / security-driven compliance", "value": 12.5, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Endpoint security", "parent": "Cybersecurity (2025 est.)", "value": 16.3, "hover": "Fortune Business Insights 2025: $16.3B; other publishers go up to $37B"},
-    {"label": "Microsoft endpoint (2024 illustrative)", "parent": "Endpoint security", "value": 8.0, "hover": "2024-era illustrative allocation; not disclosed and not updated."},
-    {"label": "CrowdStrike", "parent": "Endpoint security", "value": 4.81, "hover": "Fiscal 2026 (Jan 2026) revenue $4.81B. Whole company"},
-    {"label": "SentinelOne", "parent": "Endpoint security", "value": 1.0, "hover": "Fiscal 2026 (Jan 2026) revenue $1.00B"},
-    {"label": "Other endpoint", "parent": "Endpoint security", "value": 2.49, "hover": "Calculated: parent minus the companies shown. Small because the segment estimate is at the low end"},
-    {"label": "Data security (DLP/DSPM, 2024)", "parent": "Cybersecurity (2025 est.)", "value": 13.0, "hover": "2024 estimate kept: no comparable 2025 figure found"},
-    {"label": "Microsoft data security (2024 illustrative)", "parent": "Data security (DLP/DSPM, 2024)", "value": 5.0, "hover": "2024-era illustrative allocation; not disclosed and not updated."},
-    {"label": "Broadcom Symantec (2024 illustrative)", "parent": "Data security (DLP/DSPM, 2024)", "value": 4.0, "hover": "2024-era illustrative allocation; not disclosed and not updated."},
-    {"label": "Other data security", "parent": "Data security (DLP/DSPM, 2024)", "value": 4.0, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Security analytics & operations", "parent": "Cybersecurity (2025 est.)", "value": 11.4, "hover": "Verified Market Research 2025, security analytics and SIEM platforms: $11.4B"},
-    {"label": "Microsoft Sentinel / XDR (2024 illustrative)", "parent": "Security analytics & operations", "value": 4.0, "hover": "2024-era illustrative allocation; not disclosed and not updated."},
-    {"label": "Other security analytics", "parent": "Security analytics & operations", "value": 7.4, "hover": "Calculated: parent minus the companies shown. Splunk is counted under Cisco"},
-    {"label": "Application & API security", "parent": "Cybersecurity (2025 est.)", "value": 10.6, "hover": "Grand View 2025: $10.6B"},
-    {"label": "Akamai (security)", "parent": "Application & API security", "value": 2.24, "hover": "2025 security revenue $2.24B, of $4.2B total"},
-    {"label": "Cloudflare", "parent": "Application & API security", "value": 2.17, "hover": "2025 revenue $2.17B. Whole company"},
-    {"label": "Other application security", "parent": "Application & API security", "value": 6.19, "hover": "Calculated: parent minus the companies shown."}
+  {
+    "label": "Cybersecurity (2025 est.)",
+    "parent": "",
+    "value": 225.9,
+    "hover": "Sum of nine segment estimates; inside the $213B to $272B range of published 2025 totals"
+  },
+  {
+    "label": "Network & perimeter + OT",
+    "parent": "Cybersecurity (2025 est.)",
+    "value": 49.5,
+    "hover": "Dell'Oro network security ~$26B + MarketsandMarkets OT security $23.5B, both 2025"
+  },
+  {
+    "label": "Palo Alto Networks",
+    "parent": "Network & perimeter + OT",
+    "value": 9.2,
+    "hover": "Fiscal 2025 (Jul) revenue $9.2B. Whole company, counted once here although it also sells cloud, SOC and identity"
+  },
+  {
+    "label": "Cisco incl. Splunk (approx.)",
+    "parent": "Network & perimeter + OT",
+    "value": 8.0,
+    "hover": "Approximate fiscal 2025 run rate; the last quarter was $1.95B. Full-year figure not confirmed"
+  },
+  {
+    "label": "Fortinet",
+    "parent": "Network & perimeter + OT",
+    "value": 6.8,
+    "hover": "2025 revenue $6.80B"
+  },
+  {
+    "label": "Check Point",
+    "parent": "Network & perimeter + OT",
+    "value": 2.73,
+    "hover": "2025 revenue $2.73B"
+  },
+  {
+    "label": "Other network + OT",
+    "parent": "Network & perimeter + OT",
+    "value": 22.77,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Managed security services (MSS/MDR)",
+    "parent": "Cybersecurity (2025 est.)",
+    "value": 39.5,
+    "hover": "MarketsandMarkets 2025: $39.5B (Fortune $39.9B, Grand View $38.0B)"
+  },
+  {
+    "label": "Accenture Security (2024)",
+    "parent": "Managed security services (MSS/MDR)",
+    "value": 10.0,
+    "hover": "Last figure used: about $10B in 2024. No fiscal 2025 figure found"
+  },
+  {
+    "label": "IBM Security (2024 illustrative)",
+    "parent": "Managed security services (MSS/MDR)",
+    "value": 5.0,
+    "hover": "2024-era illustrative allocation; not disclosed and not updated."
+  },
+  {
+    "label": "Telco MSSPs (2024 illustrative)",
+    "parent": "Managed security services (MSS/MDR)",
+    "value": 5.0,
+    "hover": "AT&T, BT, Orange and peers. 2024-era illustrative allocation; not disclosed and not updated."
+  },
+  {
+    "label": "Other managed services",
+    "parent": "Managed security services (MSS/MDR)",
+    "value": 19.5,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Cloud security",
+    "parent": "Cybersecurity (2025 est.)",
+    "value": 39.1,
+    "hover": "Grand View 2025: $39.1B (range $31B to $50B)"
+  },
+  {
+    "label": "Zscaler",
+    "parent": "Cloud security",
+    "value": 2.67,
+    "hover": "Fiscal 2025 (Jul) revenue $2.67B"
+  },
+  {
+    "label": "Wiz (ARR, press report)",
+    "parent": "Cloud security",
+    "value": 1.0,
+    "hover": "Reported to have passed $1B ARR in 2025. Google closed its $32B purchase in March 2026"
+  },
+  {
+    "label": "Other cloud security",
+    "parent": "Cloud security",
+    "value": 35.43,
+    "hover": "Calculated: parent minus the companies shown. Includes cloud products of Microsoft, Palo Alto Networks and CrowdStrike"
+  },
+  {
+    "label": "Identity security (IAM/PAM/IGA)",
+    "parent": "Cybersecurity (2025 est.)",
+    "value": 26.0,
+    "hover": "MarketsandMarkets 2025: $26.0B"
+  },
+  {
+    "label": "Microsoft identity (2024 illustrative)",
+    "parent": "Identity security (IAM/PAM/IGA)",
+    "value": 5.0,
+    "hover": "2024-era illustrative allocation; not disclosed and not updated."
+  },
+  {
+    "label": "Okta",
+    "parent": "Identity security (IAM/PAM/IGA)",
+    "value": 2.92,
+    "hover": "Fiscal 2026 (Jan 2026) revenue $2.92B"
+  },
+  {
+    "label": "CyberArk",
+    "parent": "Identity security (IAM/PAM/IGA)",
+    "value": 1.36,
+    "hover": "2025 revenue $1.36B. Bought by Palo Alto Networks in February 2026"
+  },
+  {
+    "label": "SailPoint",
+    "parent": "Identity security (IAM/PAM/IGA)",
+    "value": 1.07,
+    "hover": "Fiscal 2026 (Jan 2026) revenue $1.07B"
+  },
+  {
+    "label": "Other identity",
+    "parent": "Identity security (IAM/PAM/IGA)",
+    "value": 15.65,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "GRC / security-driven compliance",
+    "parent": "Cybersecurity (2025 est.)",
+    "value": 20.5,
+    "hover": "MarketsandMarkets eGRC 2025: $20.5B ($18.3B in 2024)"
+  },
+  {
+    "label": "Big 4 + boutiques (2024 illustrative)",
+    "parent": "GRC / security-driven compliance",
+    "value": 6.0,
+    "hover": "2024-era illustrative allocation; not disclosed and not updated."
+  },
+  {
+    "label": "ServiceNow (security & risk)",
+    "parent": "GRC / security-driven compliance",
+    "value": 1.0,
+    "hover": "Security and risk passed $1B annual contract value (Q3 2025 call)"
+  },
+  {
+    "label": "RSA / Archer and peers (2024 illustrative)",
+    "parent": "GRC / security-driven compliance",
+    "value": 1.0,
+    "hover": "2024-era illustrative allocation; not disclosed and not updated."
+  },
+  {
+    "label": "Other GRC",
+    "parent": "GRC / security-driven compliance",
+    "value": 12.5,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Endpoint security",
+    "parent": "Cybersecurity (2025 est.)",
+    "value": 16.3,
+    "hover": "Fortune Business Insights 2025: $16.3B; other publishers go up to $37B"
+  },
+  {
+    "label": "Microsoft endpoint (2024 illustrative)",
+    "parent": "Endpoint security",
+    "value": 8.0,
+    "hover": "2024-era illustrative allocation; not disclosed and not updated."
+  },
+  {
+    "label": "CrowdStrike",
+    "parent": "Endpoint security",
+    "value": 4.81,
+    "hover": "Fiscal 2026 (Jan 2026) revenue $4.81B. Whole company"
+  },
+  {
+    "label": "SentinelOne",
+    "parent": "Endpoint security",
+    "value": 1.0,
+    "hover": "Fiscal 2026 (Jan 2026) revenue $1.00B"
+  },
+  {
+    "label": "Other endpoint",
+    "parent": "Endpoint security",
+    "value": 2.49,
+    "hover": "Calculated: parent minus the companies shown. Small because the segment estimate is at the low end"
+  },
+  {
+    "label": "Data security (DLP/DSPM, 2024)",
+    "parent": "Cybersecurity (2025 est.)",
+    "value": 13.0,
+    "hover": "2024 estimate kept: no comparable 2025 figure found"
+  },
+  {
+    "label": "Microsoft data security (2024 illustrative)",
+    "parent": "Data security (DLP/DSPM, 2024)",
+    "value": 5.0,
+    "hover": "2024-era illustrative allocation; not disclosed and not updated."
+  },
+  {
+    "label": "Broadcom Symantec (2024 illustrative)",
+    "parent": "Data security (DLP/DSPM, 2024)",
+    "value": 4.0,
+    "hover": "2024-era illustrative allocation; not disclosed and not updated."
+  },
+  {
+    "label": "Other data security",
+    "parent": "Data security (DLP/DSPM, 2024)",
+    "value": 4.0,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Security analytics & operations",
+    "parent": "Cybersecurity (2025 est.)",
+    "value": 11.4,
+    "hover": "Verified Market Research 2025, security analytics and SIEM platforms: $11.4B"
+  },
+  {
+    "label": "Microsoft Sentinel / XDR (2024 illustrative)",
+    "parent": "Security analytics & operations",
+    "value": 4.0,
+    "hover": "2024-era illustrative allocation; not disclosed and not updated."
+  },
+  {
+    "label": "Other security analytics",
+    "parent": "Security analytics & operations",
+    "value": 7.4,
+    "hover": "Calculated: parent minus the companies shown. Splunk is counted under Cisco"
+  },
+  {
+    "label": "Application & API security",
+    "parent": "Cybersecurity (2025 est.)",
+    "value": 10.6,
+    "hover": "Grand View 2025: $10.6B"
+  },
+  {
+    "label": "Akamai (security)",
+    "parent": "Application & API security",
+    "value": 2.24,
+    "hover": "2025 security revenue $2.24B, of $4.2B total"
+  },
+  {
+    "label": "Cloudflare",
+    "parent": "Application & API security",
+    "value": 2.17,
+    "hover": "2025 revenue $2.17B. Whole company"
+  },
+  {
+    "label": "Other application security",
+    "parent": "Application & API security",
+    "value": 6.19,
+    "hover": "Calculated: parent minus the companies shown."
+  }
 ]

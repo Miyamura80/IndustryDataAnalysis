@@ -142,9 +142,9 @@ def _(mo):
     How to read the icicle:
 
     - Root is MarketLine's 2025 total (\$14,799.5B). "Other" nodes hold everything not itemized, so child values sum exactly to their parent.
-    - Company nodes show total group revenue converted at 2025 average exchange rates. They include work outside the parent segment (CSCEC builds housing, VINCI runs concessions), so read them as scale, not market share.
+    - Company nodes show total group revenue converted at 2025 average exchange rates. They include work outside the parent segment (CSCEC builds housing, VINCI runs concessions), so read them as scale, not market share, and the "Other" boxes as rough.
     - Non-residential contractors are grouped by home region because 2025 revenue cannot be split cleanly between buildings and infrastructure.
-    - US homebuilders shrank in 2025, and Lennar fell further in fiscal 2026 (\$30.3B). D.R. Horton reported about \$33B for fiscal 2026. Turner helped ACS grow almost 20%.
+    - US homebuilders shrank in 2025. Turner helped ACS grow almost 20%.
     - Use this for order-of-magnitude sizing, not for precise reconciliation.
     """
     )

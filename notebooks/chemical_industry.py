@@ -132,8 +132,8 @@ def _(mo):
         r"""
     How to read the icicle:
 
-    - Root uses the ~US\$5.5T ex-pharma estimate. Each parent now has an "Other" node for everything not itemized, so child values sum exactly to their parent.
-    - Petrochemicals & Polymers is the gross sum of its product slices (ethylene, propylene, aromatics, PE, PP, PVC, PET, styrenics). It is larger than the \$675B net figure in the pie because feedstocks are counted again in the polymers made from them.
+    - Root uses the ~US\$5.5T ex-pharma estimate. Parents have an "Other" node for everything not itemized, except Petrochemicals & Polymers, which is a gross sum (next point).
+    - Petrochemicals & Polymers is the gross sum of its product slices (ethylene, propylene, aromatics, PE, PP, PVC, PET, styrenics). It is larger than the \$675B net figure in the pie because feedstocks are counted again in the polymers made from them, and the BASF and Dow segment boxes sit next to product slices that already include their sales.
     - Company sizes inside the petrochemical product slices (for example ExxonMobil ethylene) are illustrative. Companies do not disclose them and they were not updated.
     - Specialty Chemicals is broken down into key sub-segments (paints, adhesives, electronics, etc.) with representative market leaders.
     - Other company nodes use reported 2025 segment or group sales converted at 2025 average exchange rates, unless the label or hover text gives another year. Some include sales outside the parent segment.

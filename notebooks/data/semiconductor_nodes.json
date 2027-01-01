@@ -1,67 +1,392 @@
 [
-    {"label": "Semiconductor stack (2025)", "parent": "", "value": 997.88, "hover": "WSTS chips plus equipment, OSAT and EDA: about $998B. Layers overlap, so this is a scale marker."},
-    {"label": "Chips (WSTS 2025)", "parent": "Semiconductor stack (2025)", "value": 795.64, "hover": "WSTS 2025 actual: $795.6B, up 26.2% on 2024"},
-    {"label": "Logic IC", "parent": "Chips (WSTS 2025)", "value": 299.55, "hover": "WSTS 2025: $299.5B; 37.6% of chips"},
-    {"label": "NVIDIA (chips)", "parent": "Logic IC", "value": 125.7, "hover": "2025 chip revenue $125.7B, Gartner preliminary (Jan 2026). Company total for FY ended Jan 2026 was $215.9B including systems"},
-    {"label": "Qualcomm (chips)", "parent": "Logic IC", "value": 37.05, "hover": "2025 chip revenue $37.0B, Gartner preliminary"},
-    {"label": "Broadcom (chips)", "parent": "Logic IC", "value": 34.3, "hover": "2025 chip revenue $34.3B, Gartner preliminary"},
-    {"label": "Other logic", "parent": "Logic IC", "value": 102.5, "hover": "Calculated: parent minus the companies shown. TSMC (2025 revenue $122.4B) is not shown because its wafers are already inside its customers' chip sales"},
-    {"label": "Memory IC", "parent": "Chips (WSTS 2025)", "value": 230.04, "hover": "WSTS 2025: $230.0B; 28.9% of chips"},
-    {"label": "DRAM", "parent": "Memory IC", "value": 153.62, "hover": "Sum of four TrendForce quarterly totals for 2025: 27.0 + 31.6 + 41.4 + 53.6"},
-    {"label": "HBM", "parent": "DRAM", "value": 34.0, "hover": "Yole mid-2025 estimate for 2025 (~$34B); not a reported actual"},
-    {"label": "SK hynix (HBM)", "parent": "HBM", "value": 17.78, "hover": "TrendForce projected 2025 share 52.3%"},
-    {"label": "Samsung (HBM)", "parent": "HBM", "value": 9.76, "hover": "TrendForce projected 2025 share 28.7%"},
-    {"label": "Micron (HBM)", "parent": "HBM", "value": 6.46, "hover": "TrendForce projected 2025 share 19.0%"},
-    {"label": "Other DRAM", "parent": "DRAM", "value": 119.62, "hover": "Calculated: DRAM total minus the HBM estimate"},
-    {"label": "Samsung (DRAM)", "parent": "Other DRAM", "value": 42.49, "hover": "2025 DRAM revenue $52.25B (TrendForce quarters) minus HBM estimate"},
-    {"label": "SK hynix (DRAM)", "parent": "Other DRAM", "value": 35.14, "hover": "2025 DRAM revenue $52.9B (TrendForce quarters) minus HBM estimate"},
-    {"label": "Micron (DRAM)", "parent": "Other DRAM", "value": 29.74, "hover": "2025 DRAM revenue ~$36.2B (TrendForce quarters; 3Q derived from 4Q growth) minus HBM estimate"},
-    {"label": "Other DRAM makers", "parent": "Other DRAM", "value": 12.25, "hover": "Calculated: parent minus the companies shown. Includes CXMT, Nanya and Winbond"},
-    {"label": "NAND Flash", "parent": "Memory IC", "value": 69.7, "hover": "TrendForce January 2026 estimate for 2025: $69.7B"},
-    {"label": "Samsung (NAND)", "parent": "NAND Flash", "value": 22.0, "hover": "Sum of TrendForce 2025 quarters"},
-    {"label": "SK Group (NAND)", "parent": "NAND Flash", "value": 14.27, "hover": "Sum of TrendForce 2025 quarters, incl. Solidigm"},
-    {"label": "Kioxia", "parent": "NAND Flash", "value": 10.21, "hover": "Sum of TrendForce 2025 quarters"},
-    {"label": "Micron (NAND)", "parent": "NAND Flash", "value": 9.58, "hover": "Sum of TrendForce 2025 quarters"},
-    {"label": "SanDisk", "parent": "NAND Flash", "value": 8.94, "hover": "Sum of TrendForce 2025 quarters; separated from Western Digital in February 2025"},
-    {"label": "Other NAND makers", "parent": "NAND Flash", "value": 4.7, "hover": "Calculated: annual estimate minus the top five's reported quarters. Includes YMTC"},
-    {"label": "NOR Flash", "parent": "Memory IC", "value": 3.34, "hover": "Omdia: $3.34B in 2025. Winbond, Macronix and GigaDevice lead; no 2025 vendor split found"},
-    {"label": "Other memory and source gap", "parent": "Memory IC", "value": 3.38, "hover": "Calculated: WSTS memory minus DRAM, NAND and NOR, which come from other publishers. Includes MRAM, ReRAM and other niche memory"},
-    {"label": "Analog IC", "parent": "Chips (WSTS 2025)", "value": 86.52, "hover": "WSTS 2025: $86.5B; 10.9% of chips"},
-    {"label": "Texas Instruments (analog)", "parent": "Analog IC", "value": 14.01, "hover": "2025 Analog segment revenue $14.0B"},
-    {"label": "Infineon (auto + power/sensor)", "parent": "Analog IC", "value": 13.12, "hover": "FY2025 (Sep): Automotive €7.40B + Power & Sensor Systems €4.21B, about $13.1B. Mixed: includes MCUs, power switches and sensors"},
-    {"label": "Analog Devices", "parent": "Analog IC", "value": 11.02, "hover": "Fiscal 2025 (Oct/Nov) revenue $11.0B"},
-    {"label": "Other analog", "parent": "Analog IC", "value": 48.37, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Micro IC", "parent": "Chips (WSTS 2025)", "value": 84.87, "hover": "Microprocessors, microcontrollers, DSPs. WSTS 2025: $84.9B; 10.7% of chips"},
-    {"label": "NXP (MCU/MPU)", "parent": "Micro IC", "value": 12.27, "hover": "2025 revenue $12.27B (whole company)"},
-    {"label": "Renesas", "parent": "Micro IC", "value": 8.83, "hover": "2025 revenue ¥1,321B, about $8.8B (whole company)"},
-    {"label": "Microchip Technology", "parent": "Micro IC", "value": 4.71, "hover": "Fiscal 2026 (Mar 2026) net sales $4.71B (whole company)"},
-    {"label": "Other micro", "parent": "Micro IC", "value": 59.06, "hover": "Calculated: parent minus the companies shown. Mostly Intel and AMD processors"},
-    {"label": "Optoelectronics", "parent": "Chips (WSTS 2025)", "value": 43.04, "hover": "LEDs, lasers, image sensors. WSTS 2025: $43.0B; 5.4% of chips"},
-    {"label": "Sony CIS", "parent": "Optoelectronics", "value": 14.38, "hover": "FY2025 (Mar 2026) Imaging & Sensing Solutions sales ¥2,151.5B, about $14.4B"},
-    {"label": "Coherent (optics)", "parent": "Optoelectronics", "value": 5.81, "hover": "Fiscal 2025 (Jun 2025) revenue $5.81B (whole company)"},
-    {"label": "ams-OSRAM", "parent": "Optoelectronics", "value": 3.76, "hover": "2025 revenue €3.32B, about $3.8B (whole company)"},
-    {"label": "Other opto", "parent": "Optoelectronics", "value": 19.09, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Discrete semiconductors", "parent": "Chips (WSTS 2025)", "value": 30.73, "hover": "Diodes, MOSFETs, IGBTs. WSTS 2025: $30.7B; 3.9% of chips"},
-    {"label": "onsemi (Power Solutions)", "parent": "Discrete semiconductors", "value": 2.81, "hover": "2025 Power Solutions Group revenue $2.81B, of $6.0B total"},
-    {"label": "Infineon (Green Industrial Power)", "parent": "Discrete semiconductors", "value": 1.84, "hover": "FY2025 (Sep) segment revenue €1.63B, about $1.84B"},
-    {"label": "STMicro (Power & Discrete)", "parent": "Discrete semiconductors", "value": 1.69, "hover": "2025 Power & Discrete segment revenue, sum of four quarters"},
-    {"label": "Other discretes", "parent": "Discrete semiconductors", "value": 24.39, "hover": "Calculated: parent minus the companies shown. Includes power switches that Infineon reports inside its automotive and power segments"},
-    {"label": "Sensors (non-opto)", "parent": "Chips (WSTS 2025)", "value": 20.89, "hover": "MEMS, pressure, inertial sensors. WSTS 2025: $20.9B; 2.6% of chips"},
-    {"label": "Bosch (MEMS)", "parent": "Sensors (non-opto)", "value": 2.2, "hover": "Yole Status of the MEMS Industry 2026: about $2.2B in 2025"},
-    {"label": "Other sensors", "parent": "Sensors (non-opto)", "value": 18.69, "hover": "Calculated: parent minus the companies shown. Includes STMicro and Infineon, which do not publish a sensor total"},
-    {"label": "Chip equipment", "parent": "Semiconductor stack (2025)", "value": 135.1, "hover": "SEMI: 2025 worldwide billings $135.1B, up 15% on $117.1B"},
-    {"label": "ASML", "parent": "Chip equipment", "value": 36.95, "hover": "2025 net sales €32.7B, about $37.0B"},
-    {"label": "Applied Materials", "parent": "Chip equipment", "value": 28.37, "hover": "Fiscal 2025 (Oct) revenue $28.37B; includes services"},
-    {"label": "Tokyo Electron", "parent": "Chip equipment", "value": 16.33, "hover": "FY ended Mar 2026 net sales ¥2,443.5B, about $16.3B"},
-    {"label": "Other equipment", "parent": "Chip equipment", "value": 53.45, "hover": "Calculated: parent minus the companies shown. Includes Lam Research and KLA"},
-    {"label": "OSAT (assembly & test)", "parent": "Semiconductor stack (2025)", "value": 45.92, "hover": "DIGITIMES: 2025 OSAT market $45.9B, up 11.6%"},
-    {"label": "ASE (assembly & test)", "parent": "OSAT (assembly & test)", "value": 12.54, "hover": "2025 ATM segment revenue about $12.5B; the electronics manufacturing arm is left out"},
-    {"label": "Amkor Technology", "parent": "OSAT (assembly & test)", "value": 6.71, "hover": "2025 net sales $6.71B"},
-    {"label": "JCET Group", "parent": "OSAT (assembly & test)", "value": 5.41, "hover": "2025 revenue CNY 38.87B, about $5.4B"},
-    {"label": "Other OSAT", "parent": "OSAT (assembly & test)", "value": 21.26, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "EDA / ESD / IP", "parent": "Semiconductor stack (2025)", "value": 21.22, "hover": "ESD Alliance: four 2025 quarters total $21.2B"},
-    {"label": "Synopsys (excl. Ansys)", "parent": "EDA / ESD / IP", "value": 6.3, "hover": "Fiscal 2025 (Oct) revenue $7.05B, minus $0.76B from Ansys (bought July 2025)"},
-    {"label": "Cadence Design Systems", "parent": "EDA / ESD / IP", "value": 5.3, "hover": "2025 revenue $5.30B"},
-    {"label": "Siemens EDA (older est.)", "parent": "EDA / ESD / IP", "value": 3.0, "hover": "Not disclosed. 2024-era estimate carried over"},
-    {"label": "Other EDA / IP", "parent": "EDA / ESD / IP", "value": 6.62, "hover": "Calculated: parent minus the companies shown. Includes Arm and other IP licensors"}
+  {
+    "label": "Semiconductor stack (2025)",
+    "parent": "",
+    "value": 997.88,
+    "hover": "WSTS chips plus equipment, OSAT and EDA: about $998B. Layers overlap, so this is a scale marker."
+  },
+  {
+    "label": "Chips (WSTS 2025)",
+    "parent": "Semiconductor stack (2025)",
+    "value": 795.64,
+    "hover": "WSTS 2025 actual: $795.6B, up 26.2% on 2024"
+  },
+  {
+    "label": "Logic IC",
+    "parent": "Chips (WSTS 2025)",
+    "value": 299.55,
+    "hover": "WSTS 2025: $299.5B; 37.6% of chips"
+  },
+  {
+    "label": "NVIDIA (chips)",
+    "parent": "Logic IC",
+    "value": 125.7,
+    "hover": "2025 chip revenue $125.7B, Gartner preliminary (Jan 2026). Company total for FY ended Jan 2026 was $215.9B including systems"
+  },
+  {
+    "label": "Qualcomm (chips)",
+    "parent": "Logic IC",
+    "value": 37.05,
+    "hover": "2025 chip revenue $37.0B, Gartner preliminary"
+  },
+  {
+    "label": "Broadcom (chips)",
+    "parent": "Logic IC",
+    "value": 34.3,
+    "hover": "2025 chip revenue $34.3B, Gartner preliminary"
+  },
+  {
+    "label": "Other logic",
+    "parent": "Logic IC",
+    "value": 102.5,
+    "hover": "Calculated: parent minus the companies shown. TSMC (2025 revenue $122.4B) is not shown because its wafers are already inside its customers' chip sales"
+  },
+  {
+    "label": "Memory IC",
+    "parent": "Chips (WSTS 2025)",
+    "value": 230.04,
+    "hover": "WSTS 2025: $230.0B; 28.9% of chips"
+  },
+  {
+    "label": "DRAM",
+    "parent": "Memory IC",
+    "value": 153.62,
+    "hover": "Sum of four TrendForce quarterly totals for 2025: 27.0 + 31.6 + 41.4 + 53.6"
+  },
+  {
+    "label": "HBM",
+    "parent": "DRAM",
+    "value": 34.0,
+    "hover": "Yole mid-2025 estimate for 2025 (~$34B); not a reported actual"
+  },
+  {
+    "label": "SK hynix (HBM)",
+    "parent": "HBM",
+    "value": 17.78,
+    "hover": "TrendForce projected 2025 share 52.3%"
+  },
+  {
+    "label": "Samsung (HBM)",
+    "parent": "HBM",
+    "value": 9.76,
+    "hover": "TrendForce projected 2025 share 28.7%"
+  },
+  {
+    "label": "Micron (HBM)",
+    "parent": "HBM",
+    "value": 6.46,
+    "hover": "TrendForce projected 2025 share 19.0%"
+  },
+  {
+    "label": "Other DRAM",
+    "parent": "DRAM",
+    "value": 119.62,
+    "hover": "Calculated: DRAM total minus the HBM estimate"
+  },
+  {
+    "label": "Samsung (DRAM)",
+    "parent": "Other DRAM",
+    "value": 42.49,
+    "hover": "2025 DRAM revenue $52.25B (TrendForce quarters) minus HBM estimate"
+  },
+  {
+    "label": "SK hynix (DRAM)",
+    "parent": "Other DRAM",
+    "value": 35.14,
+    "hover": "2025 DRAM revenue $52.9B (TrendForce quarters) minus HBM estimate"
+  },
+  {
+    "label": "Micron (DRAM)",
+    "parent": "Other DRAM",
+    "value": 29.74,
+    "hover": "2025 DRAM revenue ~$36.2B (TrendForce quarters; 3Q derived from 4Q growth) minus HBM estimate"
+  },
+  {
+    "label": "Other DRAM makers",
+    "parent": "Other DRAM",
+    "value": 12.25,
+    "hover": "Calculated: parent minus the companies shown. Includes CXMT, Nanya and Winbond"
+  },
+  {
+    "label": "NAND Flash",
+    "parent": "Memory IC",
+    "value": 69.7,
+    "hover": "TrendForce January 2026 estimate for 2025: $69.7B"
+  },
+  {
+    "label": "Samsung (NAND)",
+    "parent": "NAND Flash",
+    "value": 22.0,
+    "hover": "Sum of TrendForce 2025 quarters"
+  },
+  {
+    "label": "SK Group (NAND)",
+    "parent": "NAND Flash",
+    "value": 14.27,
+    "hover": "Sum of TrendForce 2025 quarters, incl. Solidigm"
+  },
+  {
+    "label": "Kioxia",
+    "parent": "NAND Flash",
+    "value": 10.21,
+    "hover": "Sum of TrendForce 2025 quarters"
+  },
+  {
+    "label": "Micron (NAND)",
+    "parent": "NAND Flash",
+    "value": 9.58,
+    "hover": "Sum of TrendForce 2025 quarters"
+  },
+  {
+    "label": "SanDisk",
+    "parent": "NAND Flash",
+    "value": 8.94,
+    "hover": "Sum of TrendForce 2025 quarters; separated from Western Digital in February 2025"
+  },
+  {
+    "label": "Other NAND makers",
+    "parent": "NAND Flash",
+    "value": 4.7,
+    "hover": "Calculated: annual estimate minus the top five's reported quarters. Includes YMTC"
+  },
+  {
+    "label": "NOR Flash",
+    "parent": "Memory IC",
+    "value": 3.34,
+    "hover": "Omdia: $3.34B in 2025. Winbond, Macronix and GigaDevice lead; no 2025 vendor split found"
+  },
+  {
+    "label": "Other memory and source gap",
+    "parent": "Memory IC",
+    "value": 3.38,
+    "hover": "Calculated: WSTS memory minus DRAM, NAND and NOR, which come from other publishers. Includes MRAM, ReRAM and other niche memory"
+  },
+  {
+    "label": "Analog IC",
+    "parent": "Chips (WSTS 2025)",
+    "value": 86.52,
+    "hover": "WSTS 2025: $86.5B; 10.9% of chips"
+  },
+  {
+    "label": "Texas Instruments (analog)",
+    "parent": "Analog IC",
+    "value": 14.01,
+    "hover": "2025 Analog segment revenue $14.0B"
+  },
+  {
+    "label": "Infineon (auto + power/sensor)",
+    "parent": "Analog IC",
+    "value": 13.12,
+    "hover": "FY2025 (Sep): Automotive €7.40B + Power & Sensor Systems €4.21B, about $13.1B. Mixed: includes MCUs, power switches and sensors"
+  },
+  {
+    "label": "Analog Devices",
+    "parent": "Analog IC",
+    "value": 11.02,
+    "hover": "Fiscal 2025 (Oct/Nov) revenue $11.0B"
+  },
+  {
+    "label": "Other analog",
+    "parent": "Analog IC",
+    "value": 48.37,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Micro IC",
+    "parent": "Chips (WSTS 2025)",
+    "value": 84.87,
+    "hover": "Microprocessors, microcontrollers, DSPs. WSTS 2025: $84.9B; 10.7% of chips"
+  },
+  {
+    "label": "NXP (MCU/MPU)",
+    "parent": "Micro IC",
+    "value": 12.27,
+    "hover": "2025 revenue $12.27B (whole company)"
+  },
+  {
+    "label": "Renesas",
+    "parent": "Micro IC",
+    "value": 8.83,
+    "hover": "2025 revenue ¥1,321B, about $8.8B (whole company)"
+  },
+  {
+    "label": "Microchip Technology",
+    "parent": "Micro IC",
+    "value": 4.71,
+    "hover": "Fiscal 2026 (Mar 2026) net sales $4.71B (whole company)"
+  },
+  {
+    "label": "Other micro",
+    "parent": "Micro IC",
+    "value": 59.06,
+    "hover": "Calculated: parent minus the companies shown. Mostly Intel and AMD processors"
+  },
+  {
+    "label": "Optoelectronics",
+    "parent": "Chips (WSTS 2025)",
+    "value": 43.04,
+    "hover": "LEDs, lasers, image sensors. WSTS 2025: $43.0B; 5.4% of chips"
+  },
+  {
+    "label": "Sony CIS",
+    "parent": "Optoelectronics",
+    "value": 14.38,
+    "hover": "FY2025 (Mar 2026) Imaging & Sensing Solutions sales ¥2,151.5B, about $14.4B"
+  },
+  {
+    "label": "Coherent (optics)",
+    "parent": "Optoelectronics",
+    "value": 5.81,
+    "hover": "Fiscal 2025 (Jun 2025) revenue $5.81B (whole company)"
+  },
+  {
+    "label": "ams-OSRAM",
+    "parent": "Optoelectronics",
+    "value": 3.76,
+    "hover": "2025 revenue €3.32B, about $3.8B (whole company)"
+  },
+  {
+    "label": "Other opto",
+    "parent": "Optoelectronics",
+    "value": 19.09,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Discrete semiconductors",
+    "parent": "Chips (WSTS 2025)",
+    "value": 30.73,
+    "hover": "Diodes, MOSFETs, IGBTs. WSTS 2025: $30.7B; 3.9% of chips"
+  },
+  {
+    "label": "onsemi (Power Solutions)",
+    "parent": "Discrete semiconductors",
+    "value": 2.81,
+    "hover": "2025 Power Solutions Group revenue $2.81B, of $6.0B total"
+  },
+  {
+    "label": "Infineon (Green Industrial Power)",
+    "parent": "Discrete semiconductors",
+    "value": 1.84,
+    "hover": "FY2025 (Sep) segment revenue €1.63B, about $1.84B"
+  },
+  {
+    "label": "STMicro (Power & Discrete)",
+    "parent": "Discrete semiconductors",
+    "value": 1.69,
+    "hover": "2025 Power & Discrete segment revenue, sum of four quarters"
+  },
+  {
+    "label": "Other discretes",
+    "parent": "Discrete semiconductors",
+    "value": 24.39,
+    "hover": "Calculated: parent minus the companies shown. Includes power switches that Infineon reports inside its automotive and power segments"
+  },
+  {
+    "label": "Sensors (non-opto)",
+    "parent": "Chips (WSTS 2025)",
+    "value": 20.89,
+    "hover": "MEMS, pressure, inertial sensors. WSTS 2025: $20.9B; 2.6% of chips"
+  },
+  {
+    "label": "Bosch (MEMS)",
+    "parent": "Sensors (non-opto)",
+    "value": 2.2,
+    "hover": "Yole Status of the MEMS Industry 2026: about $2.2B in 2025"
+  },
+  {
+    "label": "Other sensors",
+    "parent": "Sensors (non-opto)",
+    "value": 18.69,
+    "hover": "Calculated: parent minus the companies shown. Includes STMicro and Infineon, which do not publish a sensor total"
+  },
+  {
+    "label": "Chip equipment",
+    "parent": "Semiconductor stack (2025)",
+    "value": 135.1,
+    "hover": "SEMI: 2025 worldwide billings $135.1B, up 15% on $117.1B"
+  },
+  {
+    "label": "ASML",
+    "parent": "Chip equipment",
+    "value": 36.95,
+    "hover": "2025 net sales €32.7B, about $37.0B"
+  },
+  {
+    "label": "Applied Materials",
+    "parent": "Chip equipment",
+    "value": 28.37,
+    "hover": "Fiscal 2025 (Oct) revenue $28.37B; includes services"
+  },
+  {
+    "label": "Tokyo Electron",
+    "parent": "Chip equipment",
+    "value": 16.33,
+    "hover": "FY ended Mar 2026 net sales ¥2,443.5B, about $16.3B"
+  },
+  {
+    "label": "Other equipment",
+    "parent": "Chip equipment",
+    "value": 53.45,
+    "hover": "Calculated: parent minus the companies shown. Includes Lam Research and KLA"
+  },
+  {
+    "label": "OSAT (assembly & test)",
+    "parent": "Semiconductor stack (2025)",
+    "value": 45.92,
+    "hover": "DIGITIMES: 2025 OSAT market $45.9B, up 11.6%"
+  },
+  {
+    "label": "ASE (assembly & test)",
+    "parent": "OSAT (assembly & test)",
+    "value": 12.54,
+    "hover": "2025 ATM segment revenue about $12.5B; the electronics manufacturing arm is left out"
+  },
+  {
+    "label": "Amkor Technology",
+    "parent": "OSAT (assembly & test)",
+    "value": 6.71,
+    "hover": "2025 net sales $6.71B"
+  },
+  {
+    "label": "JCET Group",
+    "parent": "OSAT (assembly & test)",
+    "value": 5.41,
+    "hover": "2025 revenue CNY 38.87B, about $5.4B"
+  },
+  {
+    "label": "Other OSAT",
+    "parent": "OSAT (assembly & test)",
+    "value": 21.26,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "EDA / ESD / IP",
+    "parent": "Semiconductor stack (2025)",
+    "value": 21.22,
+    "hover": "ESD Alliance: four 2025 quarters total $21.2B"
+  },
+  {
+    "label": "Synopsys (excl. Ansys)",
+    "parent": "EDA / ESD / IP",
+    "value": 6.3,
+    "hover": "Fiscal 2025 (Oct) revenue $7.05B, minus $0.76B from Ansys (bought July 2025)"
+  },
+  {
+    "label": "Cadence Design Systems",
+    "parent": "EDA / ESD / IP",
+    "value": 5.3,
+    "hover": "2025 revenue $5.30B"
+  },
+  {
+    "label": "Siemens EDA (older est.)",
+    "parent": "EDA / ESD / IP",
+    "value": 3.0,
+    "hover": "Not disclosed. 2024-era estimate carried over"
+  },
+  {
+    "label": "Other EDA / IP",
+    "parent": "EDA / ESD / IP",
+    "value": 6.62,
+    "hover": "Calculated: parent minus the companies shown. Includes Arm and other IP licensors"
+  }
 ]

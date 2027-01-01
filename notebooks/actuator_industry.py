@@ -55,7 +55,7 @@ def _(go):
         {"segment": "Industrial / process", "value_billion": 44.3},
         {"segment": "Robotics & factory automation", "value_billion": 17.1},
         {"segment": "Automotive", "value_billion": 25.43},
-        {"segment": "Aerospace & defence", "value_billion": 10.66},
+        {"segment": "Aircraft", "value_billion": 10.66},
         {"segment": "HVAC & building automation", "value_billion": 15.51},
     ]
 
@@ -1123,7 +1123,7 @@ def _(mo):
     How to read the revenue-growth chart:
 
     - Each line is rebased to 100 at its base year (FY2019 for all; fiscal-year ends vary by company (see below), so a label like FY2019 may be the year ending in early 2020). Indexing is on native-currency revenue, so the lines show real top-line growth, not yen/yuan/euro FX swings.
-    - The thesis shows up immediately. The China challenger cluster compounds fast: Inovance ~6.1x (group; drives + EV, robotics a slice), Estun ~3.3x, Leaderdrive ~3.1x after a 47% jump in 2025, Shuanghuan ~2.8x. The Japan incumbent cluster is comparatively flat: Nabtesco ~1.2x (like-for-like), Yaskawa ~1.3x, FANUC ~1.7x, Harmonic Drive ~1.6x with a sharp 2021-2023 cobot/automation cycle.
+    - The thesis shows up immediately. The China challenger cluster compounds fast: Inovance ~6.1x (group; drives + EV, robotics a slice), Estun ~3.3x, Leaderdrive ~3.1x after a 47% jump in 2025, Shuanghuan ~2.8x. The Japan incumbent cluster is comparatively flat: Nabtesco ~1.2x (FY2025 chained to a restated base, see below), Yaskawa ~1.3x, FANUC ~1.7x, Harmonic Drive ~1.6x with a sharp 2021-2023 cobot/automation cycle.
     - Dashed lines are group-level revenue where actuators are a fraction (Yaskawa, FANUC, Inovance, Schaeffler) - read those as direction, not pure-play actuator demand. Solid lines (Nabtesco, Harmonic Drive, Leaderdrive, Estun, Shuanghuan) are closer to robotics/actuator-pure.
 
     Caveats and sources:

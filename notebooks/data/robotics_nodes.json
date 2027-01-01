@@ -1,32 +1,182 @@
 [
-    {"label": "Robotics 2025 (directional)", "parent": "", "value": 122.5, "hover": "Sum of six segment estimates from different publishers; scopes overlap"},
-    {"label": "Defense & security", "parent": "Robotics 2025 (directional)", "value": 36.8, "hover": "Research and Markets 2025: military robots $23.1B + security robots $13.7B"},
-    {"label": "AeroVironment", "parent": "Defense & security", "value": 1.98, "hover": "Fiscal 2026 (Apr 2026) revenue $1.98B, up 141%, mainly from buying BlueHalo. Includes space and cyber work"},
-    {"label": "Kratos (Unmanned Systems)", "parent": "Defense & security", "value": 0.292, "hover": "2025 segment revenue $292M"},
-    {"label": "Other defense & security", "parent": "Defense & security", "value": 34.528, "hover": "Calculated: parent minus the companies shown. Northrop Grumman and Elbit do not publish an uncrewed-systems figure"},
-    {"label": "Industrial / factory", "parent": "Robotics 2025 (directional)", "value": 26.3, "hover": "Middle of the 2025 range: MarketsandMarkets $14.8B to Grand View $37.8B"},
-    {"label": "FANUC (Robot division)", "parent": "Industrial / factory", "value": 2.53, "hover": "FY ended Mar 2026: ¥378.6B, about $2.5B, up 14.9%"},
-    {"label": "ABB Robotics (2024)", "parent": "Industrial / factory", "value": 2.3, "hover": "2024 revenue; no 2025 figure found. Sale to SoftBank agreed in October 2025"},
-    {"label": "Yaskawa (Robotics)", "parent": "Industrial / factory", "value": 1.65, "hover": "FY ended Feb 2026: ¥247.0B, about $1.65B"},
-    {"label": "Other industrial", "parent": "Industrial / factory", "value": 19.82, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Logistics & warehouse", "parent": "Robotics 2025 (directional)", "value": 22.2, "hover": "Middle of the 2025 range: GMI $17.8B to IMARC $26.6B"},
-    {"label": "KION (Supply Chain Solutions)", "parent": "Logistics & warehouse", "value": 3.47, "hover": "2025 segment revenue €3.07B, about $3.5B (Dematic)"},
-    {"label": "AutoStore", "parent": "Logistics & warehouse", "value": 0.539, "hover": "2025 revenue $538.6M, down 10.4%"},
-    {"label": "Geek+", "parent": "Logistics & warehouse", "value": 0.441, "hover": "2025 revenue RMB 3,171M, about $0.44B, up 31.6%"},
-    {"label": "Other logistics", "parent": "Logistics & warehouse", "value": 17.75, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Medical & surgical", "parent": "Robotics 2025 (directional)", "value": 16.7, "hover": "Middle of the 2025 range: Mordor $15.5B to MarketsandMarkets $18.0B"},
-    {"label": "Intuitive Surgical", "parent": "Medical & surgical", "value": 10.06, "hover": "2025 revenue $10.06B, up 21%"},
-    {"label": "Stryker Mako (illustrative)", "parent": "Medical & surgical", "value": 4.0, "hover": "Not disclosed. Older illustrative allocation, not updated"},
-    {"label": "Medtronic robotics (illustrative)", "parent": "Medical & surgical", "value": 0.2, "hover": "Not disclosed. Older illustrative allocation, not updated"},
-    {"label": "Other medical", "parent": "Medical & surgical", "value": 2.44, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Consumer & home", "parent": "Robotics 2025 (directional)", "value": 12.4, "hover": "Middle of the 2025 range: Mordor $10.1B to GMI $14.7B"},
-    {"label": "Roborock", "parent": "Consumer & home", "value": 2.6, "hover": "2025 revenue RMB 18.7B, about $2.6B, up about 56%"},
-    {"label": "Ecovacs (robots only)", "parent": "Consumer & home", "value": 1.49, "hover": "2025 service-robot revenue RMB 10.68B, about $1.5B. Company total RMB 19.04B, about $2.65B"},
-    {"label": "iRobot (2024)", "parent": "Consumer & home", "value": 0.682, "hover": "2024 revenue. Filed for Chapter 11 in December 2025; now owned by Picea"},
-    {"label": "Other consumer", "parent": "Consumer & home", "value": 7.628, "hover": "Calculated: parent minus the companies shown."},
-    {"label": "Agriculture autonomy", "parent": "Robotics 2025 (directional)", "value": 8.1, "hover": "Fortune Business Insights 2025: $8.1B ($7.3B in 2024); other publishers go up to $17.7B"},
-    {"label": "John Deere autonomy (illustrative)", "parent": "Agriculture autonomy", "value": 3.0, "hover": "Not disclosed. Older illustrative slice of Production & Precision Ag, whose fiscal 2025 sales were about $17.3B"},
-    {"label": "CNH Precision Tech (2024)", "parent": "Agriculture autonomy", "value": 0.784, "hover": "2024 revenue; no 2025 figure found. CNH agriculture sales fell 11.5% in 2025"},
-    {"label": "DJI agriculture (illustrative)", "parent": "Agriculture autonomy", "value": 0.6, "hover": "Not disclosed. Older illustrative allocation, not updated"},
-    {"label": "Other agriculture", "parent": "Agriculture autonomy", "value": 3.716, "hover": "Calculated: parent minus the companies shown."}
+  {
+    "label": "Robotics 2025 (directional)",
+    "parent": "",
+    "value": 122.5,
+    "hover": "Sum of six segment estimates from different publishers; scopes overlap"
+  },
+  {
+    "label": "Defense & security",
+    "parent": "Robotics 2025 (directional)",
+    "value": 36.8,
+    "hover": "Research and Markets 2025: military robots $23.1B + security robots $13.7B"
+  },
+  {
+    "label": "AeroVironment",
+    "parent": "Defense & security",
+    "value": 1.98,
+    "hover": "Fiscal 2026 (Apr 2026) revenue $1.98B, up 141%, mainly from buying BlueHalo. Includes space and cyber work"
+  },
+  {
+    "label": "Kratos (Unmanned Systems)",
+    "parent": "Defense & security",
+    "value": 0.292,
+    "hover": "2025 segment revenue $292M"
+  },
+  {
+    "label": "Other defense & security",
+    "parent": "Defense & security",
+    "value": 34.528,
+    "hover": "Calculated: parent minus the companies shown. Northrop Grumman and Elbit do not publish an uncrewed-systems figure"
+  },
+  {
+    "label": "Industrial / factory",
+    "parent": "Robotics 2025 (directional)",
+    "value": 26.3,
+    "hover": "Middle of the 2025 range: MarketsandMarkets $14.8B to Grand View $37.8B"
+  },
+  {
+    "label": "FANUC (Robot division)",
+    "parent": "Industrial / factory",
+    "value": 2.53,
+    "hover": "FY ended Mar 2026: ¥378.6B, about $2.5B, up 14.9%"
+  },
+  {
+    "label": "ABB Robotics (2024)",
+    "parent": "Industrial / factory",
+    "value": 2.3,
+    "hover": "2024 revenue; no 2025 figure found. Sale to SoftBank agreed in October 2025"
+  },
+  {
+    "label": "Yaskawa (Robotics)",
+    "parent": "Industrial / factory",
+    "value": 1.65,
+    "hover": "FY ended Feb 2026: ¥247.0B, about $1.65B"
+  },
+  {
+    "label": "Other industrial",
+    "parent": "Industrial / factory",
+    "value": 19.82,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Logistics & warehouse",
+    "parent": "Robotics 2025 (directional)",
+    "value": 22.2,
+    "hover": "Middle of the 2025 range: GMI $17.8B to IMARC $26.6B"
+  },
+  {
+    "label": "KION (Supply Chain Solutions)",
+    "parent": "Logistics & warehouse",
+    "value": 3.47,
+    "hover": "2025 segment revenue €3.07B, about $3.5B (Dematic)"
+  },
+  {
+    "label": "AutoStore",
+    "parent": "Logistics & warehouse",
+    "value": 0.539,
+    "hover": "2025 revenue $538.6M, down 10.4%"
+  },
+  {
+    "label": "Geek+",
+    "parent": "Logistics & warehouse",
+    "value": 0.441,
+    "hover": "2025 revenue RMB 3,171M, about $0.44B, up 31.6%"
+  },
+  {
+    "label": "Other logistics",
+    "parent": "Logistics & warehouse",
+    "value": 17.75,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Medical & surgical",
+    "parent": "Robotics 2025 (directional)",
+    "value": 16.7,
+    "hover": "Middle of the 2025 range: Mordor $15.5B to MarketsandMarkets $18.0B"
+  },
+  {
+    "label": "Intuitive Surgical",
+    "parent": "Medical & surgical",
+    "value": 10.06,
+    "hover": "2025 revenue $10.06B, up 21%"
+  },
+  {
+    "label": "Stryker Mako (illustrative)",
+    "parent": "Medical & surgical",
+    "value": 4.0,
+    "hover": "Not disclosed. Older illustrative allocation, not updated"
+  },
+  {
+    "label": "Medtronic robotics (illustrative)",
+    "parent": "Medical & surgical",
+    "value": 0.2,
+    "hover": "Not disclosed. Older illustrative allocation, not updated"
+  },
+  {
+    "label": "Other medical",
+    "parent": "Medical & surgical",
+    "value": 2.44,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Consumer & home",
+    "parent": "Robotics 2025 (directional)",
+    "value": 12.4,
+    "hover": "Middle of the 2025 range: Mordor $10.1B to GMI $14.7B"
+  },
+  {
+    "label": "Roborock",
+    "parent": "Consumer & home",
+    "value": 2.6,
+    "hover": "2025 revenue RMB 18.7B, about $2.6B, up about 56%"
+  },
+  {
+    "label": "Ecovacs (robots only)",
+    "parent": "Consumer & home",
+    "value": 1.49,
+    "hover": "2025 service-robot revenue RMB 10.68B, about $1.5B. Company total RMB 19.04B, about $2.65B"
+  },
+  {
+    "label": "iRobot (2024)",
+    "parent": "Consumer & home",
+    "value": 0.682,
+    "hover": "2024 revenue. Filed for Chapter 11 in December 2025; now owned by Picea"
+  },
+  {
+    "label": "Other consumer",
+    "parent": "Consumer & home",
+    "value": 7.628,
+    "hover": "Calculated: parent minus the companies shown."
+  },
+  {
+    "label": "Agriculture autonomy",
+    "parent": "Robotics 2025 (directional)",
+    "value": 8.1,
+    "hover": "Fortune Business Insights 2025: $8.1B ($7.3B in 2024); other publishers go up to $17.7B"
+  },
+  {
+    "label": "John Deere autonomy (illustrative)",
+    "parent": "Agriculture autonomy",
+    "value": 3.0,
+    "hover": "Not disclosed. Older illustrative slice of Production & Precision Ag, whose fiscal 2025 sales were about $17.3B"
+  },
+  {
+    "label": "CNH Precision Tech (2024)",
+    "parent": "Agriculture autonomy",
+    "value": 0.784,
+    "hover": "2024 revenue; no 2025 figure found. CNH agriculture sales fell 11.5% in 2025"
+  },
+  {
+    "label": "DJI agriculture (illustrative)",
+    "parent": "Agriculture autonomy",
+    "value": 0.6,
+    "hover": "Not disclosed. Older illustrative allocation, not updated"
+  },
+  {
+    "label": "Other agriculture",
+    "parent": "Agriculture autonomy",
+    "value": 3.716,
+    "hover": "Calculated: parent minus the companies shown."
+  }
 ]

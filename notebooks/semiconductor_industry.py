@@ -172,7 +172,7 @@ def _(mo):
 def _(mo):
     mo.md(
         r"""
-    Sources (company figures come from each company's results release):
+    Sources (company figures come from results releases where available, otherwise from secondary reports of them):
     - WSTS via JEITA, [WSTS Spring 2026 forecast tables, with 2025 actuals](https://www.jeita.or.jp/japanese/stat/wsts/docs/20260602WSTS.pdf), 2 Jun 2026
     - WSTS, [Global Semiconductor Market grows 26% in 2025 to 796B](https://www.wsts.org/76/103/Global-Semiconductor-Market-grows-26-in-2025-to-796B), 6 Mar 2026
     - ESIA / WSTS, [Autumn 2026 forecast release](https://www.eusemiconductors.eu/sites/default/files/ESIA_WSTS_PR_AuFc2026.pdf), 1 Dec 2026
