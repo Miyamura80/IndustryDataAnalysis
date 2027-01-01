@@ -19,7 +19,7 @@ def _(mo):
 
     - This map covers multiple sectors that analysts slice differently depending on software, systems, or hardware + services scope.
     - Sector market sizes sum to ~\$27B but are not additive into one clean industry total because they mix software-only markets with hardware/systems-heavy markets (maritime and rail especially).
-    - The total is lower than the ~\$47B in the 2024 edition mainly because of one definition change, not a shrinking market: MarketsandMarkets cut its maritime safety figure from \$30.2B (2024) to \$6.0B (2025) in its latest report.
+    - The total is lower than the ~\$47B in the 2024 edition mainly because of one source: MarketsandMarkets' latest report puts maritime safety at \$6.0B (2025), against \$30.2B (2024) in its earlier edition. The summary does not say why; a narrower scope is more likely than a market that shrank by 80%.
     - Top companies are shown with total company revenue; segment-level safety compliance revenue is rarely disclosed cleanly.
     - Base year is 2025, except aviation SMS (2024). Last refreshed 1 January 2027.
 
