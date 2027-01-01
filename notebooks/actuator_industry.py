@@ -1576,7 +1576,7 @@ def _(mo):
     Company results (margins and revenue):
 
     - Emerson Q4 FY2025 (5 Nov 2025); Flowserve Q4 2025 (5 Feb 2026); Rotork 2025 (10 Mar 2026); SMC FY3/2026; Parker FY6/2025; ABB Q4 2025; BorgWarner Q4 2025 (11 Feb 2026); Denso and Aisin FY3/2026 (Apr 2026); Moog FY9/2025; Curtiss-Wright and Honeywell Q4 2025; Johnson Controls Q4 FY2025 (5 Nov 2025); Siemens FY9/2025.
-    - ABB agreed in October 2025 to sell its Robotics division to SoftBank for \$5.375B and has reported it as discontinued since Q4 2025 ([ABB](https://new.abb.com/news/detail/129685)). Closing was expected in mid to late 2026; no confirmation of closing was found.
+    - ABB agreed in October 2025 to sell its Robotics division to SoftBank for \$5.375B and has reported it as discontinued since Q4 2025 ([ABB](https://new.abb.com/news/detail/129685)). In November 2026 ABB said China's foreign-investment review had prohibited the sale of the China business ([ABB update](https://new.abb.com/news/detail/140154/update-on-divestment-of-abb-robotics)); the two companies were still in talks and no closing was found.
     - Nabtesco FY12/2025; Harmonic Drive Systems FY3/2026; Yaskawa FY2/2026 (10 Apr 2026); [FANUC FY3/2026](https://www.fanuc.co.jp/en/ir/announce/pdf/financialresult202603_e.pdf) (24 Apr 2026); Leaderdrive, Inovance, Estun and Shuanghuan 2025 annual reports (Mar-Apr 2026); Schaeffler 2025 (3 Mar 2026).
 
     Robotics, humanoids and magnets:
