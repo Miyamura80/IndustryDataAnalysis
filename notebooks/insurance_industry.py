@@ -124,7 +124,7 @@ def _(mo):
 
     - The root is the sum of the four 2025 pools, ~\$8.19T. Reinsurance is counted on top of the primary premiums it is ceded from.
     - Every level adds up exactly. "Other" nodes are remainders, so they are approximate and not published figures.
-    - Company bases differ. Life and health insurers are reported 2025 premiums, and UnitedHealth, Centene and Elevance include Medicare and Medicaid plans. Reinsurers are 2025 IFRS 17 gross reinsurance revenue (AM Best). All use calendar years.
+    - Company bases differ. Life and health insurers are reported 2025 premiums, and UnitedHealth, Centene and Elevance include Medicare and Medicaid plans. Reinsurers are 2025 IFRS 17 gross reinsurance revenue (AM Best). All use calendar years. Allianz and China Life publish life and health premium together, so their tiles are too large for a life-only comparison and the life remainder is too small.
     - AM Best's ranking of insurers by 2025 net premiums was not found, so that 2024 set was replaced. Compare companies within a branch, not across branches.
     - US P&C lines are direct premiums written for 2025 (NAIC). Company values there are NAIC market share times the line total.
     - Fire, allied lines, inland marine and D&O stay at 2024, because no 2025 direct totals with company figures were found. Surety is a net figure.

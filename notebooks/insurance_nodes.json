@@ -12,13 +12,13 @@
     "hover": "Global life insurance premiums 2025: €2,861B at 1.13 = ~US$3.23T (Allianz Research)."
   },
   {
-    "label": "🇩🇪 Allianz: Life/Health",
+    "label": "🇩🇪 Allianz: Life/Health (incl. health)",
     "parent": "Life",
     "value": 104.3,
     "hover": "Allianz Life/Health statutory gross premiums written 2025: €92.3B = ~US$104.3B. Includes some health premium."
   },
   {
-    "label": "🇨🇳 China Life",
+    "label": "🇨🇳 China Life (incl. health)",
     "parent": "Life",
     "value": 101.5,
     "hover": "China Life Insurance Company gross written premiums 2025: RMB729.9B = ~US$101.5B. Includes health and accident premium."
@@ -33,7 +33,7 @@
     "label": "Other life premiums (not split)",
     "parent": "Life",
     "value": 2950.3,
-    "hover": "Remainder of the 2025 life pool. No 2025 split by product was found; Swiss Re's latest published split is 2024: 79.5% savings, 20.5% protection."
+    "hover": "Remainder of the 2025 life pool, and too small by the health premium inside Allianz and China Life. No 2025 split by product was found; Swiss Re's latest published split is 2024: 79.5% savings, 20.5% protection."
   },
   {
     "label": "Health",
@@ -50,8 +50,8 @@
   {
     "label": "🇺🇸 Centene",
     "parent": "Health",
-    "value": 191.8,
-    "hover": "Centene premium plus premium tax revenue 2025: US$191.8B (US$171.6B without premium tax). Mostly Medicaid, Medicare and Marketplace plans."
+    "value": 171.6,
+    "hover": "Centene premium revenue 2025: US$171.6B, without US$20.2B of premium tax revenue. Mostly Medicaid, Medicare and Marketplace plans."
   },
   {
     "label": "🇺🇸 Elevance",
@@ -62,7 +62,7 @@
   {
     "label": "Other health premiums (not split)",
     "parent": "Health",
-    "value": 1198.8,
+    "value": 1219.0,
     "hover": "Remainder of the 2025 health pool. No sourced global split by product was found."
   },
   {

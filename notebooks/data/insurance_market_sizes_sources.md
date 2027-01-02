@@ -15,11 +15,11 @@ Cells that are arithmetic on sourced numbers (a sum, a published percentage shar
 
 ## Global FX assumption
 
-EUR figures are converted at the annual average rate that matches the report vintage:
+EUR figures use two rates. 1.0824 is one fixed rate for all data years up to 2024, whatever year the report itself used. 1.13 is the 2025 average and applies to 2025 only:
 
 | Data years | Rate | Applies to |
 |---|---|---|
-| 2021 to 2024 | EUR 1 = USD **1.0824** (2024 annual average) | Allianz reports of 2022 to 2025 |
+| 2021 to 2024 | EUR 1 = USD **1.0824** (2024 annual average, used as a fixed rate) | Allianz reports of 2022 to 2025 |
 | 2025 | EUR 1 = USD **1.13** (2025 annual average, 1.1300) | Allianz report of 2026 |
 
 Both are annual averages of the ECB euro reference rate (Deutsche Bundesbank, *Exchange rate statistics*; the 2025 average is also in the Bank of Finland table of average annual rates).

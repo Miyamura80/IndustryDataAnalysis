@@ -2,7 +2,6 @@
     {"label": "Blue Economy (sum of segments)", "parent": "", "value": 2653.9, "hover": "Sum of eight branches from different publishers, 2025 or latest year. Not a measured total. UNCTAD ocean trade (exports) was ~$2.5T in 2025."},
 
     {"label": "Marine & Coastal Tourism", "parent": "Blue Economy (sum of segments)", "value": 785, "hover": "Marine and coastal tourism services exports, $785B (2025, UNCTAD)."},
-    {"label": "Coastal & Other Tourism", "parent": "Marine & Coastal Tourism", "value": 647.7, "hover": "What remains of $785B after cruise and boating. 60%+ of European tourism is coastal. Highly seasonal."},
     {"label": "Cruise (four operators)", "parent": "Marine & Coastal Tourism", "value": 63.3, "hover": "Sum of the four operators shown, $63.3B. A record ~37M ocean cruise passengers in 2025 (CLIA)."},
     {"label": "Carnival Corp 🇺🇸", "parent": "Cruise (four operators)", "value": 26.6, "hover": "Revenue $26.6B (fiscal year to 30 Nov 2025; $27.7B in fiscal 2026). World's largest cruise operator."},
     {"label": "Royal Caribbean 🇺🇸", "parent": "Cruise (four operators)", "value": 17.9, "hover": "Revenue $17.9B (2025). Icon class = world's largest cruise ships. Includes Celebrity, Silversea."},

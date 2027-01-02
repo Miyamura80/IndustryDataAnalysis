@@ -276,16 +276,16 @@ def _(csv, Path, go, mo):
     overall_total = public_total + private_total
 
     treemap_labels = [
-        "Top 50 companies",
+        "50 large companies",
         "Public companies",
         "Private companies",
     ]
-    treemap_parents = ["", "Top 50 companies", "Top 50 companies"]
+    treemap_parents = ["", "50 large companies", "50 large companies"]
     treemap_values = [overall_total, public_total, private_total]
     treemap_text = [
-        "Top 50 by revenue, latest fiscal year, USD billions.",
+        "50 large companies by revenue, latest fiscal year, USD billions. Not a complete top 50.",
         "Companies listed at their fiscal year end.",
-        "Mutual life insurers large enough for the top 50. Other private firms and cooperatives were not checked.",
+        "Large mutual life insurers. Other private firms and cooperatives were not checked, so some may be missing.",
     ]
     treemap_colors = ["#d3d3d3", color_map["Public"], color_map["Private"]]
 
@@ -320,7 +320,7 @@ def _(csv, Path, go, mo):
     )
 
     treemap_fig.update_layout(
-        title="Japanese company revenue treemap: top 50, latest fiscal year (USD billions)",
+        title="Japanese company revenue treemap: 50 large companies, latest fiscal year (USD billions)",
         margin=dict(t=70, l=0, r=0, b=0),
         height=950,
     )
@@ -337,7 +337,7 @@ def _(mo):
     - Figures are for the fiscal year ended March 2026, except Canon and Bridgestone (December 2025), Sekisui House (January 2026), and Aeon and Seven & i (February 2026).
     - Every yen figure is converted at one rate, JPY 150.71 per dollar. That is the rate implied by Toyota's and Honda's yen results and their dollar figures in the 2026 Fortune Global 500. For 21 companies the yen figure is the Fortune dollar figure converted back at the same rate; the data file marks which.
     - Revenues are global consolidated revenues of Japanese-headquartered companies, not revenue earned inside Japan.
-    - Measures differ. Banks and most insurers report ordinary income, which includes investment and interest income. Sompo is insurance revenue under IFRS, a narrower measure. Nomura is revenue before interest expense.
+    - Measures differ. Banks and most insurers report ordinary income, which includes investment and interest income. Sompo is insurance revenue under IFRS, a narrower measure. Meiji Yasuda and Sumitomo Life are shown on Fortune's own revenue definition. Nomura is revenue before interest expense.
     - Fortune shows higher figures for Sony (\$87.3B) and Mitsubishi Heavy (\$37.3B), and lower ones for ENEOS (\$64.3B) and Idemitsu (\$47.3B). The chart uses the companies' own reported revenue for these.
     - Listed subsidiaries already inside a parent's total are left out (SoftBank Corp., Japan Post Insurance). Toyota Industries is counted as public because it was still listed at its March 2026 year end; its delisting was set for June 2026.
     - The previous version of this chart had no year. Its figures match the fiscal year ended March 2024 at about JPY 146.6 per dollar for most companies, and it used a narrower revenue measure for banks. Do not read the change as growth.
@@ -360,7 +360,7 @@ def _(mo):
     - JILPT, [Databook of International Labour Statistics 2026, table 1-6](https://www.jil.go.jp/kokunai/statistics/databook/2026/01/d2026_1T-06.pdf), 2026 (19.0% manufacturing share in 2024)
     - The 16 sector shares are this notebook's own earlier reconstruction from Cabinet Office industry data, not a published table.
 
-    Company revenue, top 50:
+    Company revenue, 50 large companies:
     - Fortune China, [Fortune Global 500 for 2026](https://www.fortunechina.com/fortune500/c/2026-07/28/content_475298.htm), 28 Jul 2026 (dollar figures and implied exchange rate)
     - Kigyo Scope, [Revenue ranking 2026](https://kigyo-scope.jp/ranking/revenue/), compiled from EDINET securities reports, Dec 2026
     - Minkabu, [Revenue ranking](https://minkabu.jp/financial_item_ranking/sales), 2026, and Yahoo! Finance Japan, [Revenue ranking](https://finance.yahoo.co.jp/stocks/ranking/amountOfSales?market=all), 2026
