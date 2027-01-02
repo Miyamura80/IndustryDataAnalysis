@@ -7,13 +7,14 @@ app = marimo.App(width="medium")
 @app.cell
 def _():
     import marimo as mo
+
     return (mo,)
 
 
 @app.cell
 def _(mo):
     mo.md("""
-    # Global Insurance Industry Segmentation (2024)
+    # Global Insurance Industry Segmentation (2025)
     """)
     return
 
@@ -21,17 +22,19 @@ def _(mo):
 @app.cell
 def _():
     import plotly.graph_objects as go
+
     return (go,)
 
 
 @app.cell
 def _(go):
-    # Data: global insurance premiums by sector (2024), converted EUR→USD at ~1.08
+    # Data: global insurance premiums by sector (2025). Life, P&C and Health are
+    # Allianz EUR figures converted at 1.13 USD (2025 average); reinsurance is Atlas.
     segment_data = [
-        {"segment": "Life", "value_trillion": 3.134},
-        {"segment": "Property & Casualty (P&C)", "value_trillion": 2.618},
-        {"segment": "Health", "value_trillion": 1.817},
-        {"segment": "Reinsurance", "value_trillion": 0.395},
+        {"segment": "Life", "value_trillion": 3.233},
+        {"segment": "Property & Casualty (P&C)", "value_trillion": 2.622},
+        {"segment": "Health", "value_trillion": 1.907},
+        {"segment": "Reinsurance", "value_trillion": 0.423},
     ]
 
     pie_labels = [entry["segment"] for entry in segment_data]
@@ -51,7 +54,7 @@ def _(go):
     )
 
     pie_fig.update_layout(
-        title="Global Insurance Industry Segmentation (2024 Premiums)",
+        title="Global Insurance Industry Segmentation (2025 Premiums)",
         annotations=[
             dict(text="Major<br>Sectors", x=0.5, y=0.5, font_size=14, showarrow=False)
         ],
@@ -64,15 +67,15 @@ def _(go):
 
 @app.cell
 def _(mo):
-    mo.md("""
-    **Note on Data:**
+    mo.md(r"""
+    Note on data:
 
-    - Market sizes (Life / Health / P&C) are global premium pools originally reported in **EUR** by Allianz (Global Insurance Report 2025), converted here at ~1.08 EUR/USD for visual consistency.
-    - Life: €2.902T → ~$3.1T | Health: €1.682T → ~$1.8T | P&C: €2.424T → ~$2.6T
-    - Reinsurance market size (~\$0.4T) is 2024 global reinsurance gross written premium (~\$293B non-life + ~\$102B life; Atlas Magazine / AM Best reinsurer rankings).
-    - Company figures use **AM Best 2024 net premiums written** (USD), which provides a clean comparable basis across sectors.
-    - Reinsurer company figures are AM Best **gross premiums written** from their reinsurer ranking.
-    - Total across all four sectors sums to approximately **US\$8.0T**; note reinsurance (~\$0.4T) is largely ceded from the primary Life/Health/P&C books, so primary premiums alone are ~\$7.6T (Swiss Re sigma).
+    - Life, Health and P&C are 2025 premium pools published in euros by Allianz (Global Insurance Report 2026), converted at 1.13 USD per euro, the 2025 average.
+    - Life: €2,861B = ~\$3.23T | P&C: €2,320B = ~\$2.62T | Health: €1,688B = ~\$1.91T
+    - Reinsurance is ~\$423B for 2025 (Atlas Magazine, from reinsurer accounts). It mixes gross premiums with IFRS 17 revenue.
+    - The four pools sum to ~\$8.19T. Reinsurance is mostly ceded from the other three, so primary premiums alone are ~\$7.76T.
+    - Do not read the change from the 2024 version of this page (\$7.96T) as growth. The exchange rate moved from 1.08 to 1.13 and Allianz revised its history. On its own basis Allianz reports 2025 growth of 7.1%: life 6.9%, P&C 3.8%, health 12.3%.
+    - Swiss Re counts world premiums differently: \$8.48T for 2025, without reinsurance. It puts health inside non-life.
     """)
     return
 
@@ -105,7 +108,7 @@ def _(go):
     )
 
     icicle_fig.update_layout(
-        title="Insurance Industry Icicle — 2024 premiums (billions USD)",
+        title="Insurance Industry Icicle: 2025 premiums (billions USD; 2024 where labelled)",
         margin=dict(t=70, l=0, r=0, b=0),
         uniformtext=dict(minsize=10, mode="hide"),
     )
@@ -116,24 +119,34 @@ def _(go):
 
 @app.cell
 def _(mo):
-    mo.md("""
-    **How to read the icicle:**
+    mo.md(r"""
+    How to read the icicle:
 
-    - Root shows the combined global insurance market at **~US\$8.0T** (sum of four sectors); children roll up with `branchvalues="total"`.
-    - **Life** (~$3.1T) is the largest sector by premiums, followed by **P&C** (~$2.6T), **Health** (~$1.8T), and **Reinsurance** (~$0.4T).
-    - Company nodes use AM Best 2024 net premiums written (or GPW for reinsurers) in USD for cross-sector comparability.
-    - There is inherent overlap: reinsurance premiums are ceded from primary Life, Health, and P&C books, so the \$8.0T total double-counts some premium flow.
-    - Health sector top players (UnitedHealth, Centene, Elevance) are US-centric managed-care giants; the global pool includes many smaller national carriers.
+    - The root is the sum of the four 2025 pools, ~\$8.19T. Reinsurance is counted on top of the primary premiums it is ceded from.
+    - Every level adds up exactly. "Other" nodes are remainders, so they are approximate and not published figures.
+    - Company bases differ. Life and health insurers are reported 2025 premiums, and UnitedHealth, Centene and Elevance include Medicare and Medicaid plans. Reinsurers are 2025 IFRS 17 gross reinsurance revenue (AM Best). All use calendar years.
+    - AM Best's ranking of insurers by 2025 net premiums was not found, so that 2024 set was replaced. Compare companies within a branch, not across branches.
+    - US P&C lines are direct premiums written for 2025 (NAIC). Company values there are NAIC market share times the line total.
+    - Fire, allied lines, inland marine and D&O stay at 2024, because no 2025 direct totals with company figures were found. Surety is a net figure.
+    - Cyber is a global estimate; the three companies under it are US premiums only. Monoline D&O and some cyber also sit inside US other liability, a small double count.
+    - Fire, allied lines, inland marine and surety are now US figures. The earlier, larger global estimates for them had no source. The earlier product splits of life and health were dropped for the same reason.
     """)
     return
 
 
 @app.cell
 def _(mo):
-    mo.md("""
+    mo.md(r"""
     ## US P&C market sizes (last 5 years)
 
-    US Property & Casualty net premiums written by line of business (NAIC statutory data via Triple-I / S&P Global). The dashed line sums the net-written lines only; Cyber is shown as direct premiums written (it is reported as DWP, not NPW) and is excluded from that total. The Triple-I line-of-business table is publicly archived only through 2023, so the NPW lines are blank for 2024-2025; Cyber runs to 2024.
+    US Property & Casualty net premiums written by line of business (NAIC statutory data via Triple-I / S&P Global). The dashed line sums the net-written lines only. Cyber is direct premiums written and is excluded from that total.
+
+    Notes on 2024 and 2025:
+
+    - All 2024 and 2025 points are reported results, not forecasts. Two 2025 points have a different origin: commercial auto (\$65.8B) is from AM Best, and homeowners (\$160.1B) is from Triple-I's homeowners page, not its line table.
+    - Inland marine excludes pet insurance from 2024, when pet became its own line, so it is not comparable with 2023 and earlier.
+    - Cyber covers US-domiciled insurers only. Including alien surplus lines, the US total was ~\$9.5B in 2025.
+    - The dashed line covers the lines shown, not the whole industry, which wrote \$980.3B net in 2025 (Triple-I).
     """)
     return
 
@@ -161,8 +174,7 @@ def _(go, mo):
             _rows = [
                 _r
                 for _r in _reader
-                if _r.get("segment") == "Property & Casualty"
-                and _r.get("geo") == "US"
+                if _r.get("segment") == "Property & Casualty" and _r.get("geo") == "US"
             ]
 
         _exclude = {
@@ -237,10 +249,16 @@ def _(go, mo):
 
 @app.cell
 def _(mo):
-    mo.md("""
+    mo.md(r"""
     ## Global insurance market size proxies (last 5 years, with uncertainty)
 
-    Global premium pools by segment, with a low/high band spanning reputable estimates (Swiss Re sigma, Allianz, Munich Re, OECD). The line is the point estimate; whiskers show the band. Bands widen where sources disagree on definitions — most visibly Health in 2024, where Swiss Re allocates all accident-and-health to non-life and captures the full US private-health pool, while Allianz draws health more narrowly.
+    Global premium pools by segment, with a low/high band. Where several publishers report a year (Swiss Re sigma, Allianz, Munich Re, OECD), the band spans them. Where only one does, as in 2025, it is an assumed ±2.5%, not a published error range.
+
+    Reading 2025:
+
+    - 2025 uses one publisher per segment: Allianz for life, health and P&C (at 1.13 USD per euro), Atlas Magazine for reinsurance. Earlier Allianz figures use 1.08.
+    - Health did not shrink in 2025. The 2024 point averages Allianz with Swiss Re, which uses a wider health definition; 2025 is Allianz alone. Allianz reports health growth of 12.3%.
+    - Reinsurance for 2024 is Atlas's restated \$397.7B (previously \$394.7B).
     """)
     return
 
@@ -337,10 +355,10 @@ def _(go, mo):
 
 @app.cell
 def _(mo):
-    mo.md("""
+    mo.md(r"""
     ## Cyber insurance companies (treemap by premium volume)
 
-    Treemap areas use the midpoint of the stated range (or the exact value where available). Hover shows the low/high bounds and the confidence tag.
+    Treemap areas use the midpoint of the stated range (or the exact value where available). Hover shows the low/high bounds and the confidence tag. Most values are estimates of mixed scope and year. Travelers is its US direct premium for 2025; Beazley is its worldwide book, of which ~\$0.57B was written in the US in 2025.
     """)
     return
 
@@ -409,10 +427,10 @@ def _(go):
         {
             "company": "Travelers",
             "country": "US",
-            "status": "Est.",
+            "status": "Exact (US, 2025)",
             "category": "Carrier",
-            "low_b": 0.4,
-            "high_b": 0.5,
+            "low_b": 0.544,
+            "high_b": 0.544,
         },
         {
             "company": "AXA XL",
@@ -971,9 +989,7 @@ def _(go):
                 name=_lname,
             )
         )
-    _ev_fig.add_vline(
-        x=1.0, line_width=1, line_dash="dot", line_color="#9aa4b2"
-    )
+    _ev_fig.add_vline(x=1.0, line_width=1, line_dash="dot", line_color="#9aa4b2")
     _ev_fig.update_layout(
         title="Company-level EV/revenue: the same gradient, with Alan and Lemonade as carrier outliers",
         xaxis=dict(
@@ -1073,7 +1089,9 @@ def _(go):
                 text=[_r[0] for _r in _ce_pts],
                 textposition="top center",
                 textfont=dict(size=9),
-                marker=dict(size=11, color=_ce_col, line=dict(width=0.5, color="white")),
+                marker=dict(
+                    size=11, color=_ce_col, line=dict(width=0.5, color="white")
+                ),
                 customdata=[(_r[4], _r[3] / _r[2]) for _r in _ce_pts],
                 hovertemplate=(
                     "<b>%{text}</b><br>Raised: $%{x:,.0f}M"
@@ -1262,9 +1280,9 @@ def _(go):
     _cc_vals = [-7.0, -32.0, 5.1, 17.5, 30.0]
     _cc_proj = [False, False, True, True, False]
     _cc_detail = [
-        "First annual decline on record; US DWP fell to $9.14bn",
+        "First annual decline on record; US DWP fell to $9.14bn, then rose ~3.5% to ~$9.46bn in 2025 (NAIC)",
         "Risk-adjusted, aggregate excess of loss; driven by excess capacity",
-        "$15.6bn (2025) -> $16.4bn (2026), projected",
+        "$15.6bn (2025) -> $16.4bn (2026), projected; Munich Re puts 2025 at nearly $15bn",
         "S&P Global Ratings; 15-20% range, contested vs. 8 quarters of softening",
         "Rising; the main forward uncertainty",
     ]
@@ -1463,7 +1481,52 @@ def _(mo):
 def _(mo):
     mo.md(
         """
-    ## Sources
+    ## Caveats
+
+    - Web research only, point-in-time. Some fund portfolio pages were unreachable from the research environment (proxy policy blocked the domain), so portfolios were reconstructed from funding announcements and press coverage. Announced deals are covered; unannounced or quiet positions are not.
+    - Loss ratios, rate movements, and premium totals move every quarter. Re-verify anything in section 4 before using it in a pitch.
+    - The S&P 15-20% growth projection for 2026 contradicts the observed softening. Both are recorded deliberately. Do not cite either without the other.
+    """
+    )
+    return
+
+
+@app.cell
+def _(mo):
+    mo.md(
+        r"""
+    Sources:
+
+    Premium pools and companies (2025 refresh, accessed January 2027). Publisher sites were mostly unreachable, so these figures were read in search excerpts, not in the full documents:
+
+    - Allianz Research, [Global Insurance Report 2026](https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/may/28-05-2026-Global-Insurance-report-AZ.pdf), 28 May 2026
+    - Swiss Re Institute, [sigma 2/2026: World insurance](https://www.swissre.com/dam/jcr:409c0f6b-ae4a-4de3-aec1-9864abb3fa62/2026-07-sri-world-insurance-sigma.pdf), July 2026
+    - Atlas Magazine, [World's largest reinsurers: top 20](https://www.atlas-mag.net/en/articles/worlds-largest-reinsurers-top-20), 2025 data
+    - AM Best via Insurance Journal, [World's largest reinsurers](https://www.insurancejournal.com/news/international/2026/08/18/881981.htm), 18 Aug 2026
+    - Allianz Group, [Annual Report 2025](https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/investor-relations/en/results-reports/annual-report/ar-2025/en-allianz-group-annual-report-2025.pdf), 2026
+    - China Life, [2025 annual results](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500813.pdf), 25 Mar 2026
+    - Ping An Life, [solvency report summary](https://www.pingan.com/app_upload/images/info/upload/980e2cc9-ab1b-488c-882b-5f57ffb8d28b.pdf), 2025
+    - StockAnalysis, [UnitedHealth income statement](https://stockanalysis.com/stocks/unh/financials) and [Elevance income statement](https://stockanalysis.com/stocks/elv/financials), 2025
+    - Centene, [2025 results](https://investors.centene.com/2026-02-06-CENTENE-CORPORATION-REPORTS-2025-RESULTS-AND-ANNOUNCES-2026-GUIDANCE), 6 Feb 2026
+    - Exchange rates, 2025 averages: Bank of Finland, [average annual rates](https://www.suomenpankki.fi/en/statistics/interest-rates-and-exchange-rates/exchange-rates/average-annual-exchange-rates-for-the-year-2025/) (1.1300 USD per EUR) and Federal Reserve, [AEXCHUS](https://fred.stlouisfed.org/series/AEXCHUS) (7.1875 CNY per USD)
+
+    US property and casualty lines:
+
+    - NAIC, [2025 Property and Casualty Market Share Report](https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf), 2026. Line totals and shares were read in a secondary summary, [The Insurance Landscape](https://github.com/syntaqx/syntaqx.com/blob/main/content/books/insurance/insurance-landscape.md), Nov 2026
+    - NAIC, 2024 Market Share Report (fire, allied lines and 2024 company figures), 2025
+    - Triple-I, [Net premiums written by line](https://www.iii.org/table-archive/21227), 2022-2024 and 2023-2025
+    - Triple-I, [Standard lines premiums](https://www.iii.org/publication/commercial-insurance/what-it-does/lines-of-business/standard-lines-premiums), 2025 data
+    - Triple-I, [Auto insurance](https://www.iii.org/fact-statistic/facts-statistics-auto-insurance), [Homeowners insurance](https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance) and [Industry overview](https://www.iii.org/fact-statistic/facts-statistics-industry-overview), 2025 data
+    - Triple-I, [Homeowners posts best underwriting result in over a decade](https://www.iii.org/blog/homeowners-insurance-posts-best-underwriting-result-in-over-a-decade), 2026
+    - AM Best via Risk & Insurance, [Commercial auto results](https://riskandinsurance.com/commercial-auto-underwriting-results-show-signs-of-long-awaited-improvement-am-best/), 2026
+    - AM Best, [Inland marine 2024](https://news.ambest.com/newscontent.aspx?refnum=268434), 2025; via Risk & Insurance, [Inland marine 2025](https://riskandinsurance.com/inland-marine-insurers-post-11-year-low-loss-ratio-in-25-as-competition-builds/), 2026
+    - AM Best, [US D&O segment report](https://www.businesswire.com/news/home/20260608084035/en/), 8 Jun 2026
+
+    Cyber premiums:
+
+    - Munich Re, [Cyber insurance: risks and trends 2026](https://www.munichre.com/en/insights/cyber/cyber-insurance-risks-and-trends-2026.html), 2026
+    - NAIC, [2026 Report on the Cybersecurity Insurance Market](https://content.naic.org/sites/default/files/2026-report-cybersecurity-insurance-market.pdf), 2026
+    - Triple-I, [Top 10 writers of cybersecurity insurance, 2025](https://www.iii.org/table-chart/top-10-writers-of-cybersecurity-insurance-by-direct-premiums-written-2025-1), 2026
 
     Portfolio and investor structure:
 
@@ -1496,20 +1559,6 @@ def _(mo):
     - https://www.coalitioninc.com/announcements/coalition-closes-250-million-in-series-f-funding
     - https://multiples.vc/public-comps/guidewire-valuation-multiples
     - https://windsordrake.com/insurtech-valuation/
-    """
-    )
-    return
-
-
-@app.cell
-def _(mo):
-    mo.md(
-        """
-    ## Caveats
-
-    - Web research only, point-in-time. Some fund portfolio pages were unreachable from the research environment (proxy policy blocked the domain), so portfolios were reconstructed from funding announcements and press coverage. Announced deals are covered; unannounced or quiet positions are not.
-    - Loss ratios, rate movements, and premium totals move every quarter. Re-verify anything in section 4 before using it in a pitch.
-    - The S&P 15-20% growth projection for 2026 contradicts the observed softening. Both are recorded deliberately. Do not cite either without the other.
     """
     )
     return

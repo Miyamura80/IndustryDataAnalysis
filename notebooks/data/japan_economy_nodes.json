@@ -1,308 +1,308 @@
 [
   {
-    "label": "Japan economy (2024 nominal GDP)",
+    "label": "Japan economy (2025 nominal GDP)",
     "parent": "",
-    "value": 609.3,
-    "hover": "Reconstructed sector values sum to JPY 609.3T, matching nominal GDP (JPY 609.3T)."
+    "value": 672.1,
+    "hover": "Calendar 2025 nominal GDP: JPY 672.1T (Cabinet Office). Sector values are older approximate shares multiplied by this total."
   },
   {
     "label": "Manufacturing",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 125.5,
-    "hover": "20.6% of the economy, about JPY 125.5T. Largest single sector."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 138.5,
+    "hover": "Older approximate share (20.6%) x 2025 GDP = about JPY 138.5T. Largest single sector."
   },
   {
     "label": "Toyota",
     "parent": "Manufacturing",
-    "value": 48.0,
-    "hover": "FY2025 revenue: JPY 48.0T. Shown as company revenue scale, not value-added share."
+    "value": 50.68,
+    "hover": "FY ended March 2026 sales revenue: JPY 50.68T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Honda",
     "parent": "Manufacturing",
-    "value": 21.69,
-    "hover": "FY2025 sales revenue: JPY 21.69T."
+    "value": 21.8,
+    "hover": "FY ended March 2026 sales revenue: JPY 21.80T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Sony Group",
     "parent": "Manufacturing",
-    "value": 12.96,
-    "hover": "FY2024 sales and financial services revenue: JPY 12.96T."
+    "value": 12.48,
+    "hover": "FY ended March 2026 sales from continuing operations: JPY 12.48T. Excludes the financial services business, spun off in October 2025, so it is not comparable with the earlier JPY 12.96T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Other manufacturing",
     "parent": "Manufacturing",
-    "value": 42.85,
-    "hover": "Residual of the sector after illustrative leaders; includes autos, machinery, electronics, materials, food, and other manufacturing."
+    "value": 53.54,
+    "hover": "Left over after subtracting company revenue from sector size, so not a measured amount. Residual of the sector after illustrative leaders; includes autos, machinery, electronics, materials, food, and other manufacturing."
   },
   {
     "label": "Real estate",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 67.0,
-    "hover": "11.0% of the economy, about JPY 67.0T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 73.9,
+    "hover": "Older approximate share (11.0%) x 2025 GDP = about JPY 73.9T."
   },
   {
     "label": "Mitsui Fudosan",
     "parent": "Real estate",
-    "value": 2.63,
-    "hover": "FY2024 revenue from operations: JPY 2.63T."
+    "value": 2.71,
+    "hover": "FY ended March 2026 revenue from operations: JPY 2.71T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Mitsubishi Estate",
     "parent": "Real estate",
-    "value": 1.58,
-    "hover": "FY2024 operating revenue: JPY 1.58T."
+    "value": 1.75,
+    "hover": "FY ended March 2026 operating revenue: JPY 1.75T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Sumitomo Realty & Development",
     "parent": "Real estate",
-    "value": 1.01,
-    "hover": "FY2024 revenue from operations: JPY 1.01T."
+    "value": 1.06,
+    "hover": "FY ended March 2026 net sales: JPY 1.06T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Other / imputed real estate activity",
     "parent": "Real estate",
-    "value": 61.78,
-    "hover": "Residual of sector size after illustrative listed leaders. Real estate GVA includes broad property services and imputed rent, so listed developer revenue is only a partial lens."
+    "value": 68.38,
+    "hover": "Left over after subtracting company revenue from sector size, so not a measured amount. Residual of sector size after illustrative listed leaders. Real estate GVA includes broad property services and imputed rent, so listed developer revenue is only a partial lens."
   },
   {
     "label": "Wholesale & retail trade",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 76.2,
-    "hover": "12.5% of the economy, about JPY 76.2T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 84.0,
+    "hover": "Older approximate share (12.5%) x 2025 GDP = about JPY 84.0T."
   },
   {
     "label": "Seven & i",
     "parent": "Wholesale & retail trade",
-    "value": 11.97,
-    "hover": "FY ended February 28, 2025 revenues from operations: JPY 11.97T."
+    "value": 10.43,
+    "hover": "FY ended February 2026 operating revenue: JPY 10.43T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "AEON",
     "parent": "Wholesale & retail trade",
-    "value": 10.13,
-    "hover": "FY2024 operating revenue: JPY 10.13T."
+    "value": 10.72,
+    "hover": "FY ended February 2026 operating revenue: JPY 10.72T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Fast Retailing",
     "parent": "Wholesale & retail trade",
-    "value": 3.4,
-    "hover": "FY2025 revenue: JPY 3.40T."
+    "value": 3.96,
+    "hover": "FY ended August 2026 revenue: JPY 3.96T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Other wholesale & retail",
     "parent": "Wholesale & retail trade",
-    "value": 50.7,
-    "hover": "Residual sector activity across wholesalers, convenience, supermarkets, e-commerce, apparel, and specialty retail."
+    "value": 58.89,
+    "hover": "Left over after subtracting company revenue from sector size, so not a measured amount. Residual sector activity across wholesalers, convenience, supermarkets, e-commerce, apparel, and specialty retail."
   },
   {
     "label": "Professional, scientific & technical",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 56.1,
-    "hover": "9.2% of the economy, about JPY 56.1T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 61.8,
+    "hover": "Older approximate share (9.2%) x 2025 GDP = about JPY 61.8T."
   },
   {
     "label": "Fragmented professional services base",
     "parent": "Professional, scientific & technical",
-    "value": 56.1,
+    "value": 61.8,
     "hover": "Consulting, engineering, architecture, legal, accounting, R&D, and technical services are fragmented, so a clean top-3 listed-company view is less meaningful."
   },
   {
     "label": "Health & social work",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 50.6,
-    "hover": "8.3% of the economy, about JPY 50.6T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 55.8,
+    "hover": "Older approximate share (8.3%) x 2025 GDP = about JPY 55.8T."
   },
   {
     "label": "Public / nonprofit / fragmented providers",
     "parent": "Health & social work",
-    "value": 50.6,
+    "value": 55.8,
     "hover": "Hospitals, clinics, elder care, and social services are largely public, nonprofit, or fragmented, so listed-company ranking is a weak lens."
   },
   {
     "label": "Finance & insurance",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 29.2,
-    "hover": "4.8% of the economy, about JPY 29.2T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 32.3,
+    "hover": "Older approximate share (4.8%) x 2025 GDP = about JPY 32.3T."
   },
   {
     "label": "Large banks, insurers, brokers, and asset managers",
     "parent": "Finance & insurance",
-    "value": 29.2,
+    "value": 32.3,
     "hover": "Kept aggregated here because sector output and company revenue are not directly comparable, and business-model differences make a simple top-3 revenue ranking noisy."
   },
   {
     "label": "Construction",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 32.3,
-    "hover": "5.3% of the economy, about JPY 32.3T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 35.6,
+    "hover": "Older approximate share (5.3%) x 2025 GDP = about JPY 35.6T."
   },
   {
     "label": "Daiwa House",
     "parent": "Construction",
-    "value": 5.43,
-    "hover": "FY ended March 2025 net sales: JPY 5.43T."
+    "value": 5.58,
+    "hover": "FY ended March 2026 net sales: JPY 5.58T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Sekisui House",
     "parent": "Construction",
-    "value": 4.06,
-    "hover": "FY2024 net sales: JPY 4.06T."
+    "value": 4.2,
+    "hover": "FY ended January 2026 net sales: JPY 4.20T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Obayashi",
     "parent": "Construction",
-    "value": 2.62,
-    "hover": "FY ended March 31, 2025 net sales: JPY 2.62T."
+    "value": 2.59,
+    "hover": "FY ended March 2026 net sales: JPY 2.59T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Other construction",
     "parent": "Construction",
-    "value": 20.19,
-    "hover": "Residual activity across general contractors, housing, civil engineering, specialty trades, and public works."
+    "value": 23.23,
+    "hover": "Left over after subtracting company revenue from sector size, so not a measured amount. Residual activity across general contractors, housing, civil engineering, specialty trades, and public works."
   },
   {
     "label": "Transport & postal",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 32.3,
-    "hover": "5.3% of the economy, about JPY 32.3T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 35.6,
+    "hover": "Older approximate share (5.3%) x 2025 GDP = about JPY 35.6T."
   },
   {
     "label": "JR East",
     "parent": "Transport & postal",
-    "value": 2.89,
-    "hover": "FY March 2025 operating revenue: JPY 2.89T."
+    "value": 3.08,
+    "hover": "FY ended March 2026 operating revenue: JPY 3.08T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "ANA Holdings",
     "parent": "Transport & postal",
-    "value": 2.26,
-    "hover": "FY ended March 31, 2025 revenue: JPY 2.26T."
+    "value": 2.54,
+    "hover": "FY ended March 2026 revenue: JPY 2.54T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Yamato Holdings",
     "parent": "Transport & postal",
-    "value": 1.76,
-    "hover": "FY ended March 31, 2025 operating revenue: JPY 1.76T."
+    "value": 1.87,
+    "hover": "FY ended March 2026 operating revenue: JPY 1.87T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Other transport & postal",
     "parent": "Transport & postal",
-    "value": 25.39,
-    "hover": "Residual activity across rail, trucking, shipping, airlines, warehousing, transit, and Japan Post."
+    "value": 28.11,
+    "hover": "Left over after subtracting company revenue from sector size, so not a measured amount. Residual activity across rail, trucking, shipping, airlines, warehousing, transit, and Japan Post."
   },
   {
     "label": "Public administration",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 29.9,
-    "hover": "4.9% of the economy, about JPY 29.9T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 32.9,
+    "hover": "Older approximate share (4.9%) x 2025 GDP = about JPY 32.9T."
   },
   {
     "label": "Government services",
     "parent": "Public administration",
-    "value": 29.9,
+    "value": 32.9,
     "hover": "Central and local government activity. No listed-company ranking is relevant here."
   },
   {
     "label": "Information & communications",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 28.0,
-    "hover": "4.6% of the economy, about JPY 28.0T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 30.9,
+    "hover": "Older approximate share (4.6%) x 2025 GDP = about JPY 30.9T."
   },
   {
     "label": "NTT",
     "parent": "Information & communications",
-    "value": 13.7,
-    "hover": "FY ended March 31, 2025 operating revenues: JPY 13.70T."
+    "value": 14.41,
+    "hover": "FY ended March 2026 operating revenues: JPY 14.41T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "SoftBank Corp.",
     "parent": "Information & communications",
-    "value": 6.54,
-    "hover": "FY2024 revenue: JPY 6.54T."
+    "value": 7.04,
+    "hover": "FY ended March 2026 revenue: JPY 7.04T. Listed subsidiary of SoftBank Group. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "KDDI",
     "parent": "Information & communications",
-    "value": 5.92,
-    "hover": "FY ended March 2025 consolidated revenue: JPY 5.92T."
+    "value": 6.07,
+    "hover": "FY ended March 2026 operating revenue: JPY 6.07T. Worldwide group revenue, including overseas sales and other businesses; not value added."
   },
   {
     "label": "Other info & comms",
     "parent": "Information & communications",
-    "value": 1.84,
-    "hover": "Small residual after the top telecom operators. Read carefully: company revenue is not the same thing as sector gross value added, so this is an illustration of concentration, not a reconciliation."
+    "value": 3.38,
+    "hover": "Left over after subtracting company revenue from sector size, so not a measured amount. Small residual after the top telecom operators. Read carefully: company revenue is not the same thing as sector gross value added, so this is an illustration of concentration, not a reconciliation."
   },
   {
     "label": "Other services",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 26.8,
-    "hover": "4.4% of the economy, about JPY 26.8T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 29.6,
+    "hover": "Older approximate share (4.4%) x 2025 GDP = about JPY 29.6T."
   },
   {
     "label": "Fragmented services remainder",
     "parent": "Other services",
-    "value": 26.8,
+    "value": 29.6,
     "hover": "Catch-all services bucket with heterogeneous and fragmented activity."
   },
   {
     "label": "Education",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 21.9,
-    "hover": "3.6% of the economy, about JPY 21.9T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 24.2,
+    "hover": "Older approximate share (3.6%) x 2025 GDP = about JPY 24.2T."
   },
   {
     "label": "Schools, universities, and training providers",
     "parent": "Education",
-    "value": 21.9,
+    "value": 24.2,
     "hover": "Mostly public and nonprofit activity, making a listed-company leaderboard a poor summary."
   },
   {
     "label": "Utilities, water, waste",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 15.8,
-    "hover": "2.6% of the economy, about JPY 15.8T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 17.5,
+    "hover": "Older approximate share (2.6%) x 2025 GDP = about JPY 17.5T."
   },
   {
     "label": "Power, gas, water, and waste systems",
     "parent": "Utilities, water, waste",
-    "value": 15.8,
+    "value": 17.5,
     "hover": "Aggregated here rather than forcing a top-3 list across mixed utility models."
   },
   {
     "label": "Accommodation & food services",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 11.0,
-    "hover": "1.8% of the economy, about JPY 11.0T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 12.1,
+    "hover": "Older approximate share (1.8%) x 2025 GDP = about JPY 12.1T."
   },
   {
     "label": "Hotels, restaurants, and food service operators",
     "parent": "Accommodation & food services",
-    "value": 11.0,
+    "value": 12.1,
     "hover": "Highly fragmented category with many small operators and chains."
   },
   {
     "label": "Agriculture, forestry & fishing",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 6.1,
-    "hover": "1.0% of the economy, about JPY 6.1T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 6.7,
+    "hover": "Older approximate share (1.0%) x 2025 GDP = about JPY 6.7T."
   },
   {
     "label": "Primary sector activity",
     "parent": "Agriculture, forestry & fishing",
-    "value": 6.1,
+    "value": 6.7,
     "hover": "Kept aggregated due to fragmentation and cooperative structures."
   },
   {
     "label": "Mining",
-    "parent": "Japan economy (2024 nominal GDP)",
-    "value": 0.6,
-    "hover": "0.1% of the economy, tiny at about JPY 0.6T."
+    "parent": "Japan economy (2025 nominal GDP)",
+    "value": 0.7,
+    "hover": "Older approximate share (0.1%) x 2025 GDP = about JPY 0.7T."
   },
   {
     "label": "Mining residual",
     "parent": "Mining",
-    "value": 0.6,
-    "hover": "Very small sector in Japan's 2024 economy."
+    "value": 0.7,
+    "hover": "Very small sector in Japan's economy."
   }
 ]

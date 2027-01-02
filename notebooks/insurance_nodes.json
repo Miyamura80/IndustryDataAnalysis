@@ -2,427 +2,445 @@
   {
     "label": "Global Insurance Market",
     "parent": "",
-    "value": 7964,
-    "hover": "Total global premiums 2024 across Life, Health, P&C, and Reinsurance; ~US$8.0T (converted from EUR at ~1.08 where applicable). Reinsurance is largely ceded from primary books, so primary premiums alone are ~US$7.6T."
+    "value": 8185.2,
+    "hover": "Sum of the four pools for 2025: ~US$8.19T. Reinsurance is mostly ceded from the primary pools, so primary premiums alone are ~US$7.76T (€6,869B at 1.13)."
   },
   {
     "label": "Life",
     "parent": "Global Insurance Market",
-    "value": 3134,
-    "hover": "Global life insurance premiums 2024: €2.902T → ~US$3.1T."
+    "value": 3232.9,
+    "hover": "Global life insurance premiums 2025: €2,861B at 1.13 = ~US$3.23T (Allianz Research)."
   },
   {
-    "label": "Savings & Investment Life",
+    "label": "🇩🇪 Allianz: Life/Health",
     "parent": "Life",
-    "value": 1400,
-    "hover": "Global savings/investment life (endowment, unit-linked, whole life savings) ~US$1.4T 2024. Residual: life total − annuities − protection."
+    "value": 104.3,
+    "hover": "Allianz Life/Health statutory gross premiums written 2025: €92.3B = ~US$104.3B. Includes some health premium."
   },
   {
     "label": "🇨🇳 China Life",
-    "parent": "Savings & Investment Life",
-    "value": 110.019,
-    "hover": "China Life 2024 AM Best net premiums written: US$110.0B. Predominantly savings/investment products."
-  },
-  {
-    "label": "🇩🇪 Allianz — Life",
-    "parent": "Savings & Investment Life",
-    "value": 90.163,
-    "hover": "Allianz 2024 AM Best net premiums written: US$90.2B."
-  },
-  {
-    "label": "🇨🇳 Ping An — Life",
-    "parent": "Savings & Investment Life",
-    "value": 75.5,
-    "hover": "Ping An 2024 AM Best net premiums written: US$75.5B. Heavy savings/investment book."
-  },
-  {
-    "label": "Annuities / Retirement Income",
     "parent": "Life",
-    "value": 1100,
-    "hover": "Global annuity/retirement income market ~US$1.1T 2024. Pension risk transfer, income streams."
+    "value": 101.5,
+    "hover": "China Life Insurance Company gross written premiums 2025: RMB729.9B = ~US$101.5B. Includes health and accident premium."
   },
   {
-    "label": "Protection / Term Life",
+    "label": "🇨🇳 Ping An Life",
     "parent": "Life",
-    "value": 600,
-    "hover": "Global protection/term life (pure death coverage) ~US$0.6T 2024. Back-solved from ~$1.57T projected by 2033."
+    "value": 76.8,
+    "hover": "Ping An Life written premium 2025 (Chinese accounting basis, excludes policyholder deposits): RMB552.0B = ~US$76.8B."
+  },
+  {
+    "label": "Other life premiums (not split)",
+    "parent": "Life",
+    "value": 2950.3,
+    "hover": "Remainder of the 2025 life pool. No 2025 split by product was found; Swiss Re's latest published split is 2024: 79.5% savings, 20.5% protection."
   },
   {
     "label": "Health",
     "parent": "Global Insurance Market",
-    "value": 1817,
-    "hover": "Global health insurance premiums 2024: €1.682T → ~US$1.8T."
-  },
-  {
-    "label": "Private Medical Insurance (PMI)",
-    "parent": "Health",
-    "value": 950,
-    "hover": "Global private medical insurance ~US$950B 2024. Full private cover; dominated by US managed care."
+    "value": 1907.4,
+    "hover": "Global health insurance premiums 2025: €1,688B at 1.13 = ~US$1.91T (Allianz Research). The US is more than 70% of it."
   },
   {
     "label": "🇺🇸 UnitedHealth",
-    "parent": "Private Medical Insurance (PMI)",
-    "value": 308.81,
-    "hover": "UnitedHealth Group 2024 AM Best net premiums written: US$308.8B."
+    "parent": "Health",
+    "value": 352.2,
+    "hover": "UnitedHealth Group premium revenue 2025: US$352.2B. Includes Medicare Advantage and Medicaid plans."
   },
   {
     "label": "🇺🇸 Centene",
-    "parent": "Private Medical Insurance (PMI)",
-    "value": 159.869,
-    "hover": "Centene 2024 AM Best net premiums written: US$159.9B."
+    "parent": "Health",
+    "value": 191.8,
+    "hover": "Centene premium plus premium tax revenue 2025: US$191.8B (US$171.6B without premium tax). Mostly Medicaid, Medicare and Marketplace plans."
   },
   {
     "label": "🇺🇸 Elevance",
-    "parent": "Private Medical Insurance (PMI)",
-    "value": 144.166,
-    "hover": "Elevance Health 2024 AM Best net premiums written: US$144.2B."
+    "parent": "Health",
+    "value": 164.6,
+    "hover": "Elevance Health premium revenue 2025: US$164.6B. Includes Medicare Advantage and Medicaid plans."
   },
   {
-    "label": "Supplemental / Gap Insurance",
+    "label": "Other health premiums (not split)",
     "parent": "Health",
-    "value": 420,
-    "hover": "Global supplemental/gap insurance ~US$420B 2024. Top-ups for public health systems (Europe, Asia)."
-  },
-  {
-    "label": "Dental / Vision / Cash Plans",
-    "parent": "Health",
-    "value": 230,
-    "hover": "Global dental, vision, and cash plan coverage ~US$230B 2024. Small-ticket health coverage."
-  },
-  {
-    "label": "Employer Self-Insured Admin (ASO)",
-    "parent": "Health",
-    "value": 200,
-    "hover": "Global employer ASO (administrative services only) ~US$200B 2024. Insurers managing employer risk pools."
+    "value": 1198.8,
+    "hover": "Remainder of the 2025 health pool. No sourced global split by product was found."
   },
   {
     "label": "Property & Casualty (P&C)",
     "parent": "Global Insurance Market",
-    "value": 2618,
-    "hover": "Global P&C insurance premiums 2024: €2.424T → ~US$2.6T."
+    "value": 2621.6,
+    "hover": "Global P&C insurance premiums 2025: €2,320B at 1.13 = ~US$2.62T (Allianz Research)."
   },
   {
-    "label": "Private Passenger Auto",
+    "label": "Private Passenger Auto (US, 2025)",
     "parent": "Property & Casualty (P&C)",
-    "value": 359.07,
-    "hover": "U.S. private passenger auto DPW 2024: US$359.1B (NAIC)."
+    "value": 371.04,
+    "hover": "US private passenger auto direct premiums written 2025: US$371.0B (NAIC)."
   },
   {
-    "label": "🇺🇸 State Farm — Auto",
-    "parent": "Private Passenger Auto",
-    "value": 67.75,
-    "hover": "State Farm 2024 private passenger auto DPW: US$67.8B."
+    "label": "🇺🇸 State Farm: Auto",
+    "parent": "Private Passenger Auto (US, 2025)",
+    "value": 69.16,
+    "hover": "18.64% of US private passenger auto direct premiums written 2025 (NAIC) = ~US$69.16B."
   },
   {
-    "label": "🇺🇸 Progressive — Auto",
-    "parent": "Private Passenger Auto",
-    "value": 60.05,
-    "hover": "Progressive 2024 private passenger auto DPW: US$60.1B."
+    "label": "🇺🇸 Progressive: Auto",
+    "parent": "Private Passenger Auto (US, 2025)",
+    "value": 69.01,
+    "hover": "18.60% of US private passenger auto direct premiums written 2025 (NAIC) = ~US$69.01B."
   },
   {
-    "label": "🇺🇸 Berkshire Hathaway — Auto",
-    "parent": "Private Passenger Auto",
-    "value": 41.76,
-    "hover": "Berkshire Hathaway 2024 private passenger auto DPW: US$41.8B."
+    "label": "🇺🇸 Berkshire Hathaway: Auto",
+    "parent": "Private Passenger Auto (US, 2025)",
+    "value": 42.89,
+    "hover": "11.56% of US private passenger auto direct premiums written 2025 (NAIC) = ~US$42.89B."
   },
   {
-    "label": "Homeowners (Multiple Peril)",
+    "label": "Other private auto writers",
+    "parent": "Private Passenger Auto (US, 2025)",
+    "value": 189.98,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "Homeowners (US, 2025)",
     "parent": "Property & Casualty (P&C)",
-    "value": 172.84,
-    "hover": "U.S. homeowners multiple peril DPW 2024: US$172.8B (NAIC)."
+    "value": 188.69,
+    "hover": "US homeowners multiple peril direct premiums written 2025: US$188.7B (NAIC)."
   },
   {
-    "label": "🇺🇸 State Farm — Homeowners",
-    "parent": "Homeowners (Multiple Peril)",
-    "value": 31.46,
-    "hover": "State Farm 2024 homeowners DPW: US$31.5B."
+    "label": "🇺🇸 State Farm: Homeowners",
+    "parent": "Homeowners (US, 2025)",
+    "value": 35.27,
+    "hover": "18.69% of US homeowners direct premiums written 2025 (NAIC) = ~US$35.27B."
   },
   {
-    "label": "🇺🇸 Allstate — Homeowners",
-    "parent": "Homeowners (Multiple Peril)",
-    "value": 15.49,
-    "hover": "Allstate 2024 homeowners DPW: US$15.5B."
+    "label": "🇺🇸 Allstate: Homeowners",
+    "parent": "Homeowners (US, 2025)",
+    "value": 17.77,
+    "hover": "9.42% of US homeowners direct premiums written 2025 (NAIC) = ~US$17.77B."
   },
   {
-    "label": "🇺🇸 USAA — Homeowners",
-    "parent": "Homeowners (Multiple Peril)",
-    "value": 11.9,
-    "hover": "USAA 2024 homeowners DPW: US$11.9B."
+    "label": "🇺🇸 USAA: Homeowners",
+    "parent": "Homeowners (US, 2025)",
+    "value": 13.25,
+    "hover": "7.02% of US homeowners direct premiums written 2025 (NAIC) = ~US$13.25B."
   },
   {
-    "label": "Commercial Auto",
+    "label": "Other homeowners writers",
+    "parent": "Homeowners (US, 2025)",
+    "value": 122.4,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "Commercial Auto (US, 2025)",
     "parent": "Property & Casualty (P&C)",
-    "value": 71.97,
-    "hover": "U.S. commercial auto DPW 2024: US$72.0B (NAIC)."
+    "value": 77.11,
+    "hover": "US commercial auto direct premiums written 2025: US$77.1B (NAIC)."
   },
   {
-    "label": "🇺🇸 Progressive — Comm. Auto",
-    "parent": "Commercial Auto",
-    "value": 10.79,
-    "hover": "Progressive 2024 commercial auto DPW: US$10.8B."
+    "label": "🇺🇸 Progressive: Comm. Auto",
+    "parent": "Commercial Auto (US, 2025)",
+    "value": 10.18,
+    "hover": "13.20% of US commercial auto direct premiums written 2025 (NAIC) = ~US$10.18B."
   },
   {
-    "label": "🇺🇸 Travelers — Comm. Auto",
-    "parent": "Commercial Auto",
-    "value": 3.86,
-    "hover": "Travelers 2024 commercial auto DPW: US$3.9B."
+    "label": "🇺🇸 Travelers: Comm. Auto",
+    "parent": "Commercial Auto (US, 2025)",
+    "value": 4.21,
+    "hover": "5.46% of US commercial auto direct premiums written 2025 (NAIC) = ~US$4.21B."
   },
   {
-    "label": "🇺🇸 Old Republic — Comm. Auto",
-    "parent": "Commercial Auto",
-    "value": 2.95,
-    "hover": "Old Republic 2024 commercial auto DPW: US$3.0B."
+    "label": "🇺🇸 Berkshire Hathaway: Comm. Auto",
+    "parent": "Commercial Auto (US, 2025)",
+    "value": 3.89,
+    "hover": "5.05% of US commercial auto direct premiums written 2025 (NAIC) = ~US$3.89B."
   },
   {
-    "label": "Workers' Compensation",
+    "label": "Other commercial auto writers",
+    "parent": "Commercial Auto (US, 2025)",
+    "value": 58.83,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "Workers' Compensation (US, 2025)",
     "parent": "Property & Casualty (P&C)",
-    "value": 57.48,
-    "hover": "U.S. workers' compensation DPW 2024: US$57.5B (NAIC)."
+    "value": 56.11,
+    "hover": "US workers' compensation direct premiums written 2025: US$56.1B, including state funds (NAIC)."
   },
   {
-    "label": "🇺🇸 Travelers — Workers' Comp",
-    "parent": "Workers' Compensation",
-    "value": 3.83,
-    "hover": "Travelers 2024 workers' comp DPW: US$3.8B."
+    "label": "🇺🇸 The Hartford: Workers' Comp",
+    "parent": "Workers' Compensation (US, 2025)",
+    "value": 3.73,
+    "hover": "6.65% of US workers' compensation direct premiums written 2025 (NAIC) = ~US$3.73B."
   },
   {
-    "label": "🇺🇸 The Hartford — Workers' Comp",
-    "parent": "Workers' Compensation",
-    "value": 3.71,
-    "hover": "The Hartford 2024 workers' comp DPW: US$3.7B."
+    "label": "🇺🇸 Travelers: Workers' Comp",
+    "parent": "Workers' Compensation (US, 2025)",
+    "value": 3.69,
+    "hover": "6.58% of US workers' compensation direct premiums written 2025 (NAIC) = ~US$3.69B."
   },
   {
-    "label": "🇺🇸 AmTrust — Workers' Comp",
-    "parent": "Workers' Compensation",
-    "value": 3.37,
-    "hover": "AmTrust 2024 workers' comp DPW: US$3.4B."
+    "label": "🇺🇸 AmTrust: Workers' Comp",
+    "parent": "Workers' Compensation (US, 2025)",
+    "value": 3.52,
+    "hover": "6.27% of US workers' compensation direct premiums written 2025 (NAIC) = ~US$3.52B."
   },
   {
-    "label": "Other Liability (incl. GL)",
+    "label": "Other workers' comp writers",
+    "parent": "Workers' Compensation (US, 2025)",
+    "value": 45.17,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "Other Liability incl. GL (US, 2025)",
     "parent": "Property & Casualty (P&C)",
-    "value": 129.3,
-    "hover": "U.S. other liability (incl. general liability) DPW 2024: US$129.3B (NAIC)."
+    "value": 139.51,
+    "hover": "US other liability direct premiums written 2025, general liability included: US$139.5B (NAIC lines 17.1 to 18.2)."
   },
   {
-    "label": "🇨🇭 Chubb — Other Liability",
-    "parent": "Other Liability (incl. GL)",
-    "value": 9.52,
-    "hover": "Chubb 2024 other liability DPW: US$9.5B."
+    "label": "🇨🇭 Chubb: Other Liability",
+    "parent": "Other Liability incl. GL (US, 2025)",
+    "value": 10.03,
+    "hover": "7.19% of US other liability direct premiums written 2025 (NAIC) = ~US$10.03B."
   },
   {
-    "label": "🇺🇸 Travelers — Other Liability",
-    "parent": "Other Liability (incl. GL)",
-    "value": 6.15,
-    "hover": "Travelers 2024 other liability DPW: US$6.2B."
+    "label": "🇺🇸 Travelers: Other Liability",
+    "parent": "Other Liability incl. GL (US, 2025)",
+    "value": 6.5,
+    "hover": "4.66% of US other liability direct premiums written 2025 (NAIC) = ~US$6.50B."
   },
   {
-    "label": "🇺🇸 Berkshire Hathaway — Other Liability",
-    "parent": "Other Liability (incl. GL)",
-    "value": 5.65,
-    "hover": "Berkshire Hathaway 2024 other liability DPW: US$5.7B."
+    "label": "🇺🇸 W. R. Berkley: Other Liability",
+    "parent": "Other Liability incl. GL (US, 2025)",
+    "value": 5.55,
+    "hover": "3.98% of US other liability direct premiums written 2025 (NAIC) = ~US$5.55B."
   },
   {
-    "label": "Commercial Property: Fire",
+    "label": "Other liability: remaining writers",
+    "parent": "Other Liability incl. GL (US, 2025)",
+    "value": 117.43,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "Commercial Property: Fire (US, 2024)",
     "parent": "Property & Casualty (P&C)",
-    "value": 125.6,
-    "hover": "Global commercial property (fire) premium est. ~US$125.6B (top-5 market normalization from US NAIC line mix)."
+    "value": 31.8,
+    "hover": "US fire line direct premiums written 2024: US$31.8B (NAIC). No 2025 direct total found; net premiums fell 2.3% to US$23.2B in 2025 (Triple-I)."
   },
   {
-    "label": "🇺🇸 Starr Group — Fire",
-    "parent": "Commercial Property: Fire",
+    "label": "🇺🇸 Starr Group: Fire",
+    "parent": "Commercial Property: Fire (US, 2024)",
     "value": 2.362,
-    "hover": "Starr Group 2024 fire DPW: US$2.4B."
+    "hover": "Starr Group US fire direct premiums written 2024: US$2.362B."
   },
   {
-    "label": "🇺🇸 Berkshire Hathaway — Fire",
-    "parent": "Commercial Property: Fire",
+    "label": "🇺🇸 Berkshire Hathaway: Fire",
+    "parent": "Commercial Property: Fire (US, 2024)",
     "value": 1.997,
-    "hover": "Berkshire Hathaway 2024 fire DPW: US$2.0B."
+    "hover": "Berkshire Hathaway US fire direct premiums written 2024: US$1.997B."
   },
   {
-    "label": "🇺🇸 FM Global — Fire",
-    "parent": "Commercial Property: Fire",
+    "label": "🇺🇸 FM Global: Fire",
+    "parent": "Commercial Property: Fire (US, 2024)",
     "value": 1.505,
-    "hover": "FM Global 2024 fire DPW: US$1.5B."
+    "hover": "FM Global US fire direct premiums written 2024: US$1.505B."
   },
   {
-    "label": "Commercial Property: Allied Lines",
+    "label": "Other fire writers",
+    "parent": "Commercial Property: Fire (US, 2024)",
+    "value": 25.936,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "Commercial Property: Allied Lines (US, 2024)",
     "parent": "Property & Casualty (P&C)",
-    "value": 127.4,
-    "hover": "Global commercial property (allied lines) premium est. ~US$127.4B (top-5 market normalization from US NAIC line mix)."
+    "value": 31.2,
+    "hover": "US allied lines direct premiums written 2024: US$31.2B (NAIC). No 2025 direct total found; net premiums were US$19.9B in 2025 (Triple-I)."
   },
   {
-    "label": "🇺🇸 FM Global — Allied Lines",
-    "parent": "Commercial Property: Allied Lines",
+    "label": "🇺🇸 FM Global: Allied Lines",
+    "parent": "Commercial Property: Allied Lines (US, 2024)",
     "value": 1.955,
-    "hover": "FM Global 2024 allied lines DPW: US$2.0B."
+    "hover": "FM Global US allied lines direct premiums written 2024: US$1.955B."
   },
   {
-    "label": "🇺🇸 Citizens Property Insurance — Allied Lines",
-    "parent": "Commercial Property: Allied Lines",
+    "label": "🇺🇸 Citizens Property: Allied Lines",
+    "parent": "Commercial Property: Allied Lines (US, 2024)",
     "value": 1.763,
-    "hover": "Citizens Property Insurance Corp 2024 allied lines DPW: US$1.8B."
+    "hover": "Citizens Property Insurance US allied lines direct premiums written 2024: US$1.763B."
   },
   {
-    "label": "🇺🇸 Berkshire Hathaway — Allied Lines",
-    "parent": "Commercial Property: Allied Lines",
+    "label": "🇺🇸 Berkshire Hathaway: Allied Lines",
+    "parent": "Commercial Property: Allied Lines (US, 2024)",
     "value": 1.665,
-    "hover": "Berkshire Hathaway 2024 allied lines DPW: US$1.7B."
+    "hover": "Berkshire Hathaway US allied lines direct premiums written 2024: US$1.665B."
   },
   {
-    "label": "Inland Marine",
+    "label": "Other allied lines writers",
+    "parent": "Commercial Property: Allied Lines (US, 2024)",
+    "value": 25.817,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "Inland Marine (US, 2024)",
     "parent": "Property & Casualty (P&C)",
-    "value": 141.0,
-    "hover": "Global inland marine premium est. ~US$141.0B (top-5 market normalization from US NAIC line mix)."
+    "value": 34.68,
+    "hover": "US inland marine direct premiums written 2024: US$34.7B (AM Best). No 2025 direct total found; 2025 writers: Liberty Mutual US$4.35B, CNA US$2.56B, Allianz US$2.4B."
   },
   {
-    "label": "🇺🇸 Liberty Mutual — Inland Marine",
-    "parent": "Inland Marine",
+    "label": "🇺🇸 Liberty Mutual: Inland Marine",
+    "parent": "Inland Marine (US, 2024)",
     "value": 4.323,
-    "hover": "Liberty Mutual 2024 inland marine US DPW: US$4.3B."
+    "hover": "Liberty Mutual US inland marine direct premiums written 2024: US$4.323B."
   },
   {
-    "label": "🇺🇸 CNA — Inland Marine",
-    "parent": "Inland Marine",
+    "label": "🇺🇸 CNA: Inland Marine",
+    "parent": "Inland Marine (US, 2024)",
     "value": 2.856,
-    "hover": "CNA 2024 inland marine US DPW: US$2.9B."
+    "hover": "CNA US inland marine direct premiums written 2024: US$2.856B."
   },
   {
-    "label": "🇩🇪 Allianz — Inland Marine",
-    "parent": "Inland Marine",
+    "label": "🇩🇪 Allianz: Inland Marine",
+    "parent": "Inland Marine (US, 2024)",
     "value": 2.508,
-    "hover": "Allianz 2024 inland marine US DPW: US$2.5B."
+    "hover": "Allianz US inland marine direct premiums written 2024: US$2.508B."
   },
   {
-    "label": "Surety",
+    "label": "Other inland marine writers",
+    "parent": "Inland Marine (US, 2024)",
+    "value": 24.993,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "Surety (US net, 2025)",
     "parent": "Property & Casualty (P&C)",
-    "value": 41.4,
-    "hover": "Global surety premium est. ~US$41.4B (top-5 market normalization from US NAIC line mix)."
+    "value": 10.82,
+    "hover": "US surety NET premiums written 2025: US$10.8B (Triple-I); no direct total was found. Largest writers by 2024 direct premium: Travelers US$1.36B, Liberty Mutual US$1.26B, Zurich US$0.72B."
   },
   {
-    "label": "🇺🇸 Travelers — Surety",
-    "parent": "Surety",
-    "value": 1.363,
-    "hover": "Travelers 2024 surety DPW: US$1.4B."
-  },
-  {
-    "label": "🇺🇸 Liberty Mutual — Surety",
-    "parent": "Surety",
-    "value": 1.257,
-    "hover": "Liberty Mutual 2024 surety DPW: US$1.3B."
-  },
-  {
-    "label": "🇨🇭 Zurich — Surety",
-    "parent": "Surety",
-    "value": 0.719,
-    "hover": "Zurich 2024 surety DPW: US$0.7B."
-  },
-  {
-    "label": "Cyber",
+    "label": "Cyber (global, 2025)",
     "parent": "Property & Casualty (P&C)",
-    "value": 15.3,
-    "hover": "Global cyber insurance premium 2024: ~US$15.3B (Munich Re estimate)."
+    "value": 15.0,
+    "hover": "Global cyber insurance premium 2025: nearly US$15B (Munich Re estimate). Company nodes are US direct premiums only. Cyber also overlaps the US other liability line."
   },
   {
-    "label": "🇨🇭 Chubb — Cyber",
-    "parent": "Cyber",
-    "value": 0.561,
-    "hover": "Chubb 2024 cyber DPW: US$0.6B."
+    "label": "🇨🇭 Chubb: Cyber (US)",
+    "parent": "Cyber (global, 2025)",
+    "value": 0.629,
+    "hover": "Chubb US cyber direct premiums written 2025: US$0.63B (NAIC)."
   },
   {
-    "label": "🇺🇸 Travelers — Cyber",
-    "parent": "Cyber",
-    "value": 0.535,
-    "hover": "Travelers 2024 cyber DPW: US$0.5B."
+    "label": "🇬🇧 Beazley: Cyber (US)",
+    "parent": "Cyber (global, 2025)",
+    "value": 0.571,
+    "hover": "Beazley US cyber direct premiums written 2025: US$0.57B (NAIC). Excludes its non-US book."
   },
   {
-    "label": "🇨🇦 Fairfax — Cyber",
-    "parent": "Cyber",
-    "value": 0.361,
-    "hover": "Fairfax 2024 cyber DPW: US$0.4B."
+    "label": "🇺🇸 Travelers: Cyber (US)",
+    "parent": "Cyber (global, 2025)",
+    "value": 0.544,
+    "hover": "Travelers US cyber direct premiums written 2025: US$0.54B (NAIC)."
   },
   {
-    "label": "D&O (Monoline)",
+    "label": "Other cyber writers and non-US premium",
+    "parent": "Cyber (global, 2025)",
+    "value": 13.256,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "D&O Monoline (US, 2024)",
     "parent": "Property & Casualty (P&C)",
     "value": 10.83,
-    "hover": "U.S. D&O (monoline) DPW 2024: US$10.8B."
+    "hover": "US monoline D&O direct premiums written 2024: US$10.8B. AM Best puts 2025 at just over US$10B, with no company figures found. Also counted inside the US other liability line."
   },
   {
-    "label": "🇨🇭 Chubb INA — D&O",
-    "parent": "D&O (Monoline)",
+    "label": "🇨🇭 Chubb INA: D&O",
+    "parent": "D&O Monoline (US, 2024)",
     "value": 0.96,
-    "hover": "Chubb INA Group 2024 D&O DPW: US$1.0B."
+    "hover": "Chubb INA Group US D&O direct premiums written 2024: US$0.96B."
   },
   {
-    "label": "🇺🇸 AIG — D&O",
-    "parent": "D&O (Monoline)",
+    "label": "🇺🇸 AIG: D&O",
+    "parent": "D&O Monoline (US, 2024)",
     "value": 0.939,
-    "hover": "AIG 2024 D&O DPW: US$0.9B."
+    "hover": "AIG US D&O direct premiums written 2024: US$0.939B."
   },
   {
-    "label": "🇫🇷 AXA XL — D&O",
-    "parent": "D&O (Monoline)",
+    "label": "🇫🇷 AXA XL: D&O",
+    "parent": "D&O Monoline (US, 2024)",
     "value": 0.876,
-    "hover": "XL America (AXA XL) 2024 D&O DPW: US$0.9B."
+    "hover": "XL America (AXA XL) US D&O direct premiums written 2024: US$0.876B."
   },
   {
-    "label": "Medical Professional Liability",
+    "label": "Other D&O writers",
+    "parent": "D&O Monoline (US, 2024)",
+    "value": 8.055,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "Medical Professional Liability (US, 2025)",
     "parent": "Property & Casualty (P&C)",
-    "value": 12.6,
-    "hover": "U.S. medical professional liability DPW 2024: US$12.6B (NAIC)."
+    "value": 13.43,
+    "hover": "US medical professional liability direct premiums written 2025: US$13.4B (NAIC)."
   },
   {
-    "label": "🇺🇸 Berkshire Hathaway — Med Mal",
-    "parent": "Medical Professional Liability",
-    "value": 2.21,
-    "hover": "Berkshire Hathaway 2024 medical professional liability DPW: US$2.2B."
+    "label": "🇺🇸 Berkshire Hathaway: Med Mal",
+    "parent": "Medical Professional Liability (US, 2025)",
+    "value": 2.19,
+    "hover": "16.27% of US medical professional liability direct premiums written 2025 (NAIC) = ~US$2.19B."
   },
   {
     "label": "🇺🇸 The Doctors Company",
-    "parent": "Medical Professional Liability",
-    "value": 1.27,
-    "hover": "The Doctors Company 2024 medical professional liability DPW: US$1.3B."
+    "parent": "Medical Professional Liability (US, 2025)",
+    "value": 1.32,
+    "hover": "9.82% of US medical professional liability direct premiums written 2025 (NAIC) = ~US$1.32B."
   },
   {
-    "label": "🇺🇸 CNA — Med Mal",
-    "parent": "Medical Professional Liability",
-    "value": 0.76,
-    "hover": "CNA 2024 medical professional liability DPW: US$0.8B."
+    "label": "🇺🇸 CNA: Med Mal",
+    "parent": "Medical Professional Liability (US, 2025)",
+    "value": 0.81,
+    "hover": "6.02% of US medical professional liability direct premiums written 2025 (NAIC) = ~US$0.81B."
+  },
+  {
+    "label": "Other med mal writers",
+    "parent": "Medical Professional Liability (US, 2025)",
+    "value": 9.11,
+    "hover": "Remainder of this line; not split by company here."
+  },
+  {
+    "label": "Non-US and other P&C lines",
+    "parent": "Property & Casualty (P&C)",
+    "value": 1641.38,
+    "hover": "Remainder of the 2025 global P&C pool: premiums outside the US plus US lines not listed here, such as commercial multi-peril. Approximate, because the listed lines mix direct and net, 2024 and 2025, and overlap slightly."
   },
   {
     "label": "Reinsurance",
     "parent": "Global Insurance Market",
-    "value": 395,
-    "hover": "Global reinsurance gross written premium 2024: ~US$0.4T (~$293B non-life + ~$102B life; Atlas Magazine / AM Best reinsurer rankings)."
-  },
-  {
-    "label": "P&C Reinsurance",
-    "parent": "Reinsurance",
-    "value": 293,
-    "hover": "Global non-life (P&C) reinsurance gross premiums ~US$293B 2024. Dominates catastrophe and capital relief markets."
-  },
-  {
-    "label": "🇨🇭 Swiss Re",
-    "parent": "P&C Reinsurance",
-    "value": 36.181,
-    "hover": "Swiss Re 2024 AM Best GPW: US$36.2B. Writes both P&C and L&H but predominantly P&C cat/treaty."
+    "value": 423.3,
+    "hover": "Global reinsurance premiums 2025: ~US$423.3B (Atlas Magazine, reinsurer accounts). Mixes gross premiums and IFRS 17 revenue. No 2025 life/non-life split found; 2024 was 74% non-life."
   },
   {
     "label": "🇩🇪 Munich Re",
-    "parent": "P&C Reinsurance",
-    "value": 32.555,
-    "hover": "Munich Re 2024 AM Best GPW: US$32.6B. Writes both P&C and L&H but predominantly P&C cat/treaty."
+    "parent": "Reinsurance",
+    "value": 35.4,
+    "hover": "Munich Re gross reinsurance revenue 2025 (IFRS 17, AM Best): US$35.4B. Covers non-life and life; excludes its primary insurance business."
+  },
+  {
+    "label": "🇨🇭 Swiss Re",
+    "parent": "Reinsurance",
+    "value": 34.6,
+    "hover": "Swiss Re gross reinsurance revenue 2025 (IFRS 17, AM Best): US$34.6B. Covers non-life and life; excludes its primary insurance business."
   },
   {
     "label": "🇩🇪 Hannover Re",
-    "parent": "P&C Reinsurance",
-    "value": 27.48,
-    "hover": "Hannover Re 2024 AM Best GPW: US$27.5B. Writes both P&C and L&H but predominantly P&C cat/treaty."
+    "parent": "Reinsurance",
+    "value": 31.5,
+    "hover": "Hannover Re gross reinsurance revenue 2025 (IFRS 17, AM Best): US$31.5B. Covers non-life and life; excludes its primary insurance business."
   },
   {
-    "label": "Life & Health Reinsurance",
+    "label": "Other reinsurers",
     "parent": "Reinsurance",
-    "value": 102,
-    "hover": "Global life & health reinsurance gross premiums ~US$102B 2024."
+    "value": 321.8,
+    "hover": "Remainder of the 2025 reinsurance pool. Approximate: the total (Atlas) and the company figures (AM Best) come from different compilations."
   }
 ]

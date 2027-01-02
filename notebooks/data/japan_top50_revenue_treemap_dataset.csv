@@ -1,52 +1,51 @@
-Rank,Company,Type,RevenueUsdBillions
-1,Toyota,Public,315.10
-2,Honda,Public,142.45
-3,Mitsubishi Corporation,Public,133.59
-4,Itochu,Public,95.76
-5,ENEOS Holdings,Public,94.55
-6,NTT,Public,91.18
-7,"Mitsui & Co.",Public,91.00
-8,Sony Group,Public,90.14
-9,Nissan Motor,Public,86.45
-10,Japan Post Holdings,Public,81.58
-11,7-Eleven / Seven & i,Public,79.79
-12,Nippon Life Insurance,Private,72.18
-13,Dai-ichi Life Holdings,Public,71.38
-14,Toyota Tsusho,Public,69.53
-15,Hitachi,Public,66.28
-16,Aeon,Public,65.54
-17,Nippon Steel,Public,60.51
-18,Idemitsu Kosan,Public,59.48
-19,Panasonic Holdings,Public,57.97
-20,Marubeni,Public,49.46
-21,DENSO,Public,48.75
-22,Tokio Marine Holdings,Public,48.30
-23,Sumitomo Corporation,Public,47.12
-24,SoftBank Group,Public,46.10
-25,Tokyo Electric Power (TEPCO),Public,45.10
-26,Mitsubishi UFJ Financial Group,Public,44.40
-27,MS&AD Insurance Group,Public,44.03
-28,KDDI,Public,39.25
-29,Meiji Yasuda Life Insurance,Private,36.88
-30,Suzuki Motor,Public,36.60
-31,Mitsubishi Electric,Public,35.81
-32,Daiwa House Industry,Public,35.43
-33,JFE Holdings,Public,35.29
-34,Sumitomo Life Insurance,Private,34.00
-35,Sumitomo Mitsui Financial Group,Public,33.64
-36,Aisin,Public,33.51
-37,Sompo Holdings,Public,32.96
-38,Mazda Motor,Public,32.92
-39,Subaru,Public,32.11
-40,Mitsubishi Heavy Industries,Public,31.73
-41,Sumitomo Electric Industries,Public,30.03
-42,Takeda Pharmaceutical,Public,29.97
-43,Daikin Industries,Public,29.96
-44,Mitsubishi Chemical Group,Public,29.92
-45,NTT Data Group,Public,29.77
-46,Bridgestone,Public,29.19
-47,Canon,Public,28.89
-48,Kansai Electric Power,Public,27.64
-49,Sekisui House,Public,26.36
-50,Komatsu,Public,26.35
-51,Rest of covered universe,Mixed,2304.79
+Rank,Company,Type,RevenueUsdBillions,RevenueJpyBillions,FiscalYearEnd,RevenueMeasure,FigureSource
+1,Toyota,Public,336.31,50684.95,March 2026,Revenue,Company JPY figure
+2,Honda,Public,144.63,21796.60,March 2026,Revenue,Company JPY figure
+3,Mitsubishi Corporation,Public,125.51,18915.99,March 2026,Revenue,Company JPY figure
+4,Itochu,Public,98.36,14823.09,March 2026,Revenue,Company JPY figure
+5,Nippon Life Insurance,Private,98.03,14774.80,March 2026,Ordinary income,Company JPY figure
+6,Mitsubishi UFJ Financial Group,Public,97.01,14620.74,March 2026,Ordinary income,Fortune Global 500 USD figure
+7,NTT,Public,95.61,14409.02,March 2026,Revenue,Fortune Global 500 USD figure
+8,Mitsui & Co.,Public,92.86,13995.13,March 2026,Revenue,Fortune Global 500 USD figure
+9,Sony Group,Public,82.81,12479.60,March 2026,"Sales, continuing operations (financial services excluded)",Company JPY figure
+10,Nissan Motor,Public,79.67,12007.80,March 2026,Revenue,Fortune Global 500 USD figure
+11,ENEOS Holdings,Public,78.07,11765.47,March 2026,Revenue,Company JPY figure
+12,Toyota Tsusho,Public,76.72,11561.85,March 2026,Revenue,Fortune Global 500 USD figure
+13,Japan Post Holdings,Public,75.91,11440.50,March 2026,Ordinary income,Fortune Global 500 USD figure
+14,Dai-ichi Life Group,Public,75.03,11308.19,March 2026,Ordinary income,Fortune Global 500 USD figure
+15,Sumitomo Mitsui Financial Group,Public,71.60,10790.78,March 2026,Ordinary income,Fortune Global 500 USD figure
+16,Aeon,Public,71.10,10715.34,February 2026,Revenue,Company JPY figure
+17,Hitachi,Public,70.25,10586.78,March 2026,Revenue,Company JPY figure
+18,7-Eleven / Seven & i,Public,69.21,10430.27,February 2026,Revenue,Company JPY figure
+19,Nippon Steel,Public,66.77,10063.22,March 2026,Revenue,Company JPY figure
+20,Mizuho Financial Group,Public,60.28,9085.44,March 2026,Ordinary income,Company JPY figure
+21,Tokio Marine Holdings,Public,58.87,8872.28,March 2026,Ordinary income,Company JPY figure
+22,Marubeni,Public,54.85,8265.84,March 2026,Revenue,Company JPY figure
+23,Idemitsu Kosan,Public,53.78,8105.89,March 2026,Revenue,Company JPY figure
+24,Panasonic Holdings,Public,53.41,8048.67,March 2026,Revenue,Fortune Global 500 USD figure
+25,SoftBank Group,Public,51.75,7798.59,March 2026,Revenue,Fortune Global 500 USD figure
+26,MS&AD Insurance Group,Public,50.78,7652.98,March 2026,Ordinary income,Fortune Global 500 USD figure
+27,DENSO,Public,50.03,7539.92,March 2026,Revenue,Fortune Global 500 USD figure
+28,Meiji Yasuda Life Insurance,Private,49.38,7441.77,March 2026,Revenue,Fortune Global 500 USD figure
+29,Sumitomo Corporation,Public,48.68,7337.21,March 2026,Revenue,Fortune Global 500 USD figure
+30,Tokyo Electric Power (TEPCO),Public,41.99,6328.52,March 2026,Revenue,Fortune Global 500 USD figure
+31,Suzuki Motor,Public,41.76,6292.93,March 2026,Revenue,Fortune Global 500 USD figure
+32,KDDI,Public,40.29,6071.91,March 2026,Revenue,Company JPY figure
+33,Sumitomo Life Insurance,Private,39.64,5974.14,March 2026,Revenue,Fortune Global 500 USD figure
+34,Mitsubishi Electric,Public,39.11,5894.71,March 2026,Revenue,Fortune Global 500 USD figure
+35,Daiwa House Industry,Public,37.00,5576.86,March 2026,Revenue,Company JPY figure
+36,Sompo Holdings,Public,35.65,5372.92,March 2026,Insurance revenue (IFRS),Company JPY figure
+37,Aisin,Public,33.96,5117.73,March 2026,Revenue,Fortune Global 500 USD figure
+38,Sumitomo Electric Industries,Public,33.91,5110.14,March 2026,Revenue,Fortune Global 500 USD figure
+39,Daikin Industries,Public,33.28,5015.00,March 2026,Revenue,Fortune Global 500 USD figure
+40,Mitsubishi Heavy Industries,Public,33.00,4974.17,March 2026,Revenue,Company JPY figure
+41,Mazda Motor,Public,32.63,4918.17,March 2026,Revenue,Company JPY figure
+42,Subaru,Public,31.75,4784.97,March 2026,Revenue,Company JPY figure
+43,Nomura Holdings,Public,31.57,4758.49,March 2026,Total revenue before interest expense,Company JPY figure
+44,Canon,Public,30.69,4624.73,December 2025,Revenue,Company JPY figure
+45,JFE Holdings,Public,30.12,4539.27,March 2026,Revenue,Company JPY figure
+46,Takeda Pharmaceutical,Public,29.90,4505.72,March 2026,Revenue,Company JPY figure
+47,Bridgestone,Public,29.39,4429.45,December 2025,Revenue,Company JPY figure
+48,Toyota Industries,Public,28.99,4369.50,March 2026,Revenue,Company JPY figure
+49,Sekisui House,Public,27.85,4197.92,January 2026,Revenue,Company JPY figure
+50,Komatsu,Public,27.42,4132.75,March 2026,Revenue,Company JPY figure
