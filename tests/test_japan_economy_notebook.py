@@ -1,3 +1,4 @@
+import csv
 import importlib.util
 import json
 from pathlib import Path
@@ -44,7 +45,7 @@ class TestJapanEconomyNotebook(TestTemplate):
 
         labels = {node["label"] for node in nodes}
 
-        assert "Japan economy (2024 nominal GDP)" in labels
+        assert "Japan economy (2025 nominal GDP)" in labels
         assert "Manufacturing" in labels
         assert "Real estate" in labels
         assert "Wholesale & retail trade" in labels
@@ -53,9 +54,10 @@ class TestJapanEconomyNotebook(TestTemplate):
         assert "NTT" in labels
         assert "Seven & i" in labels
 
-    def test_treemap_csv_contains_public_private_and_mixed_rows(self):
+    def test_treemap_csv_contains_public_and_private_rows(self):
         csv_text = self.treemap_csv_path.read_text(encoding="utf-8")
 
-        assert "Toyota,Public,315.10" in csv_text
-        assert "Nippon Life Insurance,Private,72.18" in csv_text
-        assert "Rest of covered universe,Mixed,2304.79" in csv_text
+        assert "Toyota,Public,336.31" in csv_text
+        assert "Nippon Life Insurance,Private,98.03" in csv_text
+        assert len(csv_text.strip().splitlines()) == 51
+        assert {len(row) for row in csv.reader(csv_text.splitlines())} == {8}
