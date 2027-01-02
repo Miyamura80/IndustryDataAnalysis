@@ -1,3 +1,4 @@
+import csv
 import importlib.util
 import json
 from pathlib import Path
@@ -59,4 +60,4 @@ class TestJapanEconomyNotebook(TestTemplate):
         assert "Toyota,Public,336.31" in csv_text
         assert "Nippon Life Insurance,Private,98.03" in csv_text
         assert len(csv_text.strip().splitlines()) == 51
-        assert {line.count(",") for line in csv_text.strip().splitlines()} == {7}
+        assert {len(row) for row in csv.reader(csv_text.splitlines())} == {8}
